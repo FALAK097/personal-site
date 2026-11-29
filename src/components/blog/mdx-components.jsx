@@ -1,7 +1,7 @@
 const headingStyles = {
-  h2: "mt-16 scroll-mt-24 text-3xl font-bold tracking-tight text-foreground first:mt-0",
-  h3: "mt-12 scroll-mt-24 text-2xl font-bold tracking-tight text-foreground",
-  h4: "mt-10 scroll-mt-24 text-xl font-semibold tracking-tight text-foreground",
+  h2: "mb-5 mt-20 scroll-mt-24 text-[1.75rem] font-semibold leading-tight tracking-[-0.035em] text-foreground first:mt-0 sm:text-[2rem]",
+  h3: "mb-4 mt-14 scroll-mt-24 text-[1.35rem] font-semibold leading-snug tracking-[-0.025em] text-foreground sm:text-[1.5rem]",
+  h4: "mb-3 mt-11 scroll-mt-24 text-lg font-semibold tracking-tight text-foreground",
 };
 
 function resolveImageSource(src) {
@@ -25,6 +25,49 @@ export function Figure({ src, alt = "", caption, className = "" }) {
         </figcaption>
       )}
     </figure>
+  );
+}
+
+export function WideFigure(props) {
+  return <Figure {...props} className={`article-wide ${props.className ?? ""}`} />;
+}
+
+export function Mark({ children }) {
+  return (
+    <mark className="rounded-[0.25em] bg-clay-100 px-1 py-0.5 text-inherit decoration-clone dark:bg-clay-900/70">
+      {children}
+    </mark>
+  );
+}
+
+export function KeyPoint({ title = "Key point", children }) {
+  return (
+    <aside className="not-prose my-10 rounded-2xl border border-clay-300/50 bg-clay-50/60 px-5 py-5 dark:border-clay-800 dark:bg-clay-950/35">
+      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-clay-700 dark:text-clay-300">{title}</p>
+      <div className="mt-2 text-[0.98rem] leading-7 text-foreground/85 [&>p]:m-0">{children}</div>
+    </aside>
+  );
+}
+
+export function PullQuote({ children }) {
+  return (
+    <blockquote className="not-prose article-wide my-14 border-y border-border py-8 text-center text-2xl font-medium leading-[1.4] tracking-[-0.025em] text-foreground sm:px-8 sm:text-3xl">
+      {children}
+    </blockquote>
+  );
+}
+
+export function Steps({ children }) {
+  return <div className="not-prose my-10 space-y-3 [counter-reset:step]">{children}</div>;
+}
+
+export function Step({ title, children }) {
+  return (
+    <section className="relative rounded-2xl border border-border/80 bg-muted/20 py-5 pl-16 pr-5 [counter-increment:step]">
+      <span className="absolute left-5 top-5 grid size-7 place-items-center rounded-full bg-foreground font-mono text-xs text-background before:content-[counter(step)]" aria-hidden="true" />
+      <h4 className="text-base font-semibold text-foreground">{title}</h4>
+      <div className="mt-2 text-sm leading-7 text-muted-foreground [&>p]:m-0">{children}</div>
+    </section>
   );
 }
 
@@ -102,8 +145,14 @@ export function Metric({ value, label }) {
 
 export const mdxComponents = {
   Figure,
+  WideFigure,
   Diagram: Figure,
   Video,
+  Mark,
+  KeyPoint,
+  PullQuote,
+  Steps,
+  Step,
   Metric,
   MetricGrid,
   Flow,
@@ -129,7 +178,7 @@ export const mdxComponents = {
     return (
       <a
         href={href}
-        className="font-medium text-clay-600 underline decoration-clay-300 underline-offset-4 transition-colors hover:text-clay-500 dark:text-clay-300 dark:decoration-clay-700"
+        className="font-medium text-clay-700 underline decoration-clay-300 decoration-[1.5px] underline-offset-[0.22em] transition-colors hover:text-clay-600 dark:text-clay-300 dark:decoration-clay-700"
         {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
         {...props}
       >
@@ -137,6 +186,14 @@ export const mdxComponents = {
       </a>
     );
   },
+  strong: ({ children, ...props }) => (
+    <strong
+      className="box-decoration-clone rounded-[0.22em] bg-clay-100/65 px-1 py-0.5 font-semibold text-foreground dark:bg-clay-950/70"
+      {...props}
+    >
+      {children}
+    </strong>
+  ),
   table: ({ children, ...props }) => (
     <div className="my-8 overflow-x-auto rounded-xl border border-border shadow-sm">
       <table className="my-0 w-full min-w-[720px] text-left text-sm" {...props}>
@@ -178,7 +235,7 @@ export const mdxComponents = {
   ),
   blockquote: ({ children, ...props }) => (
     <blockquote
-      className="my-8 rounded-r-xl border-l-4 border-clay-400 bg-muted/50 px-6 py-4 text-foreground"
+      className="my-10 border-l-2 border-clay-400 bg-transparent py-1 pl-6 text-[1.08em] italic leading-8 text-foreground"
       {...props}
     >
       {children}

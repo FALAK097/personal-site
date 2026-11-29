@@ -51,7 +51,7 @@ export function KeyPoint({ title = "Key point", children }) {
 
 export function PullQuote({ children }) {
   return (
-    <blockquote className="not-prose article-wide my-14 border-y border-border py-8 text-center text-2xl font-medium leading-[1.4] tracking-[-0.025em] text-foreground sm:px-8 sm:text-3xl">
+    <blockquote className="not-prose article-wide my-10 border-y border-border py-6 text-center text-xl font-medium leading-[1.4] tracking-[-0.025em] text-foreground sm:my-14 sm:px-8 sm:py-8 sm:text-3xl">
       {children}
     </blockquote>
   );

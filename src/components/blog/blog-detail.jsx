@@ -64,7 +64,7 @@ export default function BlogDetail({ post, children, toc, prevPost, nextPost }) 
 
       <div className="mx-auto mt-14 grid w-full max-w-[1260px] items-start px-5 min-[1200px]:grid-cols-[minmax(160px,210px)_minmax(0,740px)_minmax(160px,210px)] min-[1200px]:gap-x-[30px]">
         <div className="hidden min-[1200px]:block" aria-hidden="true" />
-        <article className="blog-prose prose prose-neutral min-w-0 max-w-[740px] dark:prose-invert prose-p:text-muted-foreground prose-li:text-muted-foreground prose-strong:text-foreground prose-code:font-medium prose-pre:my-0 prose-pre:bg-transparent">
+        <article className="blog-prose !text-[0.9375rem] !leading-[1.7] sm:!text-base sm:!leading-7 prose prose-neutral min-w-0 max-w-[740px] dark:prose-invert prose-p:text-muted-foreground prose-li:text-muted-foreground prose-strong:text-foreground prose-code:font-medium prose-pre:my-0 prose-pre:bg-transparent">
                     {children}
         </article>
         <ArticleToc items={toc} />

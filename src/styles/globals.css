@@ -401,7 +401,7 @@
   }
 
   .blog-prose hr {
-    margin-block: 4.5rem;
+    margin-block: 3rem;
     border-color: hsl(var(--border));
   }
 

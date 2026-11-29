@@ -9,7 +9,6 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
     [items],
   );
   const [activeId, setActiveId] = useState("");
-  const [progress, setProgress] = useState(0);
 
   useEffect(() => {
     const headings = links
@@ -26,12 +25,6 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
       );
       setActiveId((passed.at(-1) ?? headings[0]).id);
 
-      const article = headings[0].closest("article");
-      if (article) {
-        const rect = article.getBoundingClientRect();
-        const total = Math.max(1, rect.height - window.innerHeight * 0.45);
-        setProgress(Math.min(100, Math.max(0, ((-rect.top + marker) / total) * 100)));
-      }
       frame = 0;
     };
     const onScroll = () => {
@@ -52,7 +45,7 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
 
   const navigation = (
     <nav aria-label="On this page">
-      <ol className="space-y-0.5 text-[0.82rem]">
+      <ol className="space-y-1 border-l border-dashed border-clay-500/70 text-[0.84rem]">
         {links.map((item) => {
           const id = item.url.slice(1);
 
@@ -62,10 +55,10 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
                 href={item.url}
                 aria-current={activeId === id ? "location" : undefined}
                 className={cn(
-                  "block border-l py-1.5 pl-3 leading-[1.35] no-underline transition-colors",
+                  "relative block py-1.5 pl-5 leading-[1.4] no-underline transition-colors",
                   activeId === id
-                    ? "border-clay-500 font-medium text-foreground"
-                    : "border-border/80 text-muted-foreground hover:border-clay-300 hover:text-foreground",
+                    ? "font-normal text-foreground before:absolute before:-left-px before:top-0 before:h-full before:border-l-2 before:border-clay-500"
+                    : "text-muted-foreground hover:text-foreground",
                 )}
               >
                 {item.title}
@@ -79,7 +72,7 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
 
   if (variant === "mobile") {
     return (
-      <details className="group mb-10 rounded-2xl border border-border bg-muted/25 p-4 min-[1080px]:hidden">
+      <details className="group mb-10 rounded-2xl border border-border bg-muted/25 p-4 min-[1200px]:hidden">
         <summary className="cursor-pointer list-none font-medium text-foreground marker:content-none">
           <span className="flex items-center justify-between">
             On this page
@@ -93,16 +86,10 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
 
   return (
     <aside
-      className="hidden max-h-[calc(100vh-8rem)] self-start overflow-y-auto pr-2 min-[1080px]:sticky min-[1080px]:top-24 min-[1080px]:block"
+      className="hidden max-h-[calc(100vh-8rem)] self-start overflow-y-auto pr-1 min-[1200px]:sticky min-[1200px]:top-24 min-[1200px]:block"
       aria-label="Table of contents"
     >
-      <div className="mb-5 flex items-center justify-between gap-3">
-        <p className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-foreground">On this page</p>
-        <span className="font-mono text-[0.62rem] tabular-nums text-muted-foreground">{Math.round(progress)}%</span>
-      </div>
-      <div className="mb-4 h-px overflow-hidden bg-border" aria-hidden="true">
-        <div className="h-full bg-clay-500 transition-[width] duration-150" style={{ width: `${progress}%` }} />
-      </div>
+      <p className="mb-4 text-xs font-medium uppercase tracking-[0.08em] text-foreground">On this page</p>
       {navigation}
     </aside>
   );

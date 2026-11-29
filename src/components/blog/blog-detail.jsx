@@ -35,8 +35,8 @@ function ArticleLink({ post, direction }) {
 
 export default function BlogDetail({ post, children, toc, prevPost, nextPost }) {
   return (
-    <main className="mx-auto w-full max-w-[1180px] flex-1 px-5 pb-20 pt-9 sm:px-7 sm:pt-12">
-      <header className="mx-auto max-w-[920px]">
+    <main className="w-full flex-1 pb-20 pt-9 sm:pt-12">
+      <header className="site-container">
         <nav aria-label="Breadcrumb" className="mb-8">
           <Link href="/writing" className="group inline-flex items-center gap-2 text-sm text-muted-foreground no-underline transition-colors hover:text-foreground">
             <ArrowLeft className="size-4 transition-transform group-hover:-translate-x-0.5" />
@@ -67,9 +67,12 @@ export default function BlogDetail({ post, children, toc, prevPost, nextPost }) 
         </div>
       </header>
 
-      <ArticleHero slug={post.slug} label={post.tags?.[0] ?? "Engineering notes"} />
+      <div className="site-container">
+        <ArticleHero slug={post.slug} label={post.tags?.[0] ?? "Engineering notes"} />
+      </div>
 
-      <div className="mx-auto mt-14 grid max-w-[1020px] items-start gap-16 min-[1080px]:grid-cols-[minmax(0,740px)_230px]">
+      <div className="mx-auto mt-14 grid w-full max-w-[1260px] items-start px-5 min-[1200px]:grid-cols-[minmax(160px,210px)_minmax(0,740px)_minmax(160px,210px)] min-[1200px]:gap-x-[30px]">
+        <div className="hidden min-[1200px]:block" aria-hidden="true" />
         <article className="blog-prose prose prose-neutral min-w-0 max-w-[740px] dark:prose-invert prose-p:text-muted-foreground prose-li:text-muted-foreground prose-strong:text-foreground prose-code:font-medium prose-pre:my-0 prose-pre:bg-transparent">
           <ArticleToc items={toc} variant="mobile" />
           {children}
@@ -77,7 +80,7 @@ export default function BlogDetail({ post, children, toc, prevPost, nextPost }) 
         <ArticleToc items={toc} />
       </div>
 
-      <div className="mx-auto mt-16 max-w-[1020px] min-[1080px]:pr-[246px]">
+      <div className="site-container mt-16">
         <section className="flex flex-col gap-5 border-y border-border/70 py-7 sm:flex-row sm:items-center sm:justify-between">
           <div><p className="text-base font-medium text-foreground">Worth sharing?</p><p className="mt-1 text-sm leading-6 text-muted-foreground">Send this article to someone building something similar.</p></div>
           <ShareArticleButton title={post.title} description={post.description} />

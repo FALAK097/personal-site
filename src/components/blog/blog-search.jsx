@@ -5,8 +5,6 @@ import Link from "next/link";
 import { format } from "date-fns";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BlogList } from "@/components/blog/blog-list";
-import { useArticleViewCounts } from "@/components/blog/article-view-count";
-import { formatViewCount } from "@/lib/article-views-core";
 
 const SEARCH_DEBOUNCE_MS = 180;
 const MAX_QUERY_LENGTH = 80;
@@ -164,7 +162,7 @@ function buildSnippet(rawContent, terms) {
   return nodes;
 }
 
-function SearchRow({ post, query, count }) {
+function SearchRow({ post, query }) {
   const terms = splitTerms(query);
   const highlightedTitle = highlightText(post.title, query);
   const highlightedDescription = highlightText(post.description, query);
@@ -177,7 +175,7 @@ function SearchRow({ post, query, count }) {
     <article className="group flat-row">
       <Link href={`/writing/${post.slug}`} className="portfolio-hover block">
         <div className="flex flex-col space-y-2">
-          <h2 className="text-base font-medium text-foreground">
+          <h2 className="text-base font-medium text-foreground transition-colors group-hover:text-[#2563eb] dark:group-hover:text-clay-500">
             {highlightedTitle ?? post.title}
           </h2>
           <p className="text-muted-foreground text-sm line-clamp-2 leading-relaxed">
@@ -206,8 +204,6 @@ function SearchRow({ post, query, count }) {
             </time>
             <span>•</span>
             <span>{post.readingTime} min read</span>
-            <span>•</span>
-            <span className="tabular-nums">{formatViewCount(count)} views</span>
           </div>
         </div>
       </Link>
@@ -223,8 +219,6 @@ export function BlogSearch({ posts, initialQuery = "", title, intro }) {
   const [composing, setComposing] = useState(false);
   const debounceRef = useRef(null);
   const inputRef = useRef(null);
-  const slugs = useMemo(() => posts.map((post) => post.slug), [posts]);
-  const viewCounts = useArticleViewCounts(slugs);
 
   const index = useMemo(
     () =>
@@ -291,13 +285,10 @@ export function BlogSearch({ posts, initialQuery = "", title, intro }) {
   }, [index, terms, hasQuery]);
 
   return (
-    <div className="space-y-10">
-      <header className="border-b border-border/70 pb-8">
-        <div className="flex items-start justify-between gap-5">
-          <div>
-            <p className="mb-3 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-clay-700 dark:text-clay-300">Field notes</p>
-            <h1 className="text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">{title}</h1>
-          </div>
+    <div className="space-y-8">
+      <header className="space-y-2">
+        <div className="flex items-center justify-between gap-4">
+          <h1 className="page-heading">{title}</h1>
           <div className="relative w-44 sm:w-56">
             <Search
               className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
@@ -340,11 +331,11 @@ export function BlogSearch({ posts, initialQuery = "", title, intro }) {
             ) : null}
           </div>
         </div>
-        {intro ? <p className="mt-4 max-w-[62ch] text-base leading-7 text-muted-foreground">{intro}</p> : null}
+        {intro ? <p className="page-intro">{intro}</p> : null}
       </header>
 
       {!hasQuery ? (
-        <BlogList posts={posts} viewCounts={viewCounts} />
+        <BlogList posts={posts} />
       ) : results.length ? (
         <div key={q} className="animate-in fade-in-0 duration-150">
           <p className="mb-4 font-mono text-xs text-muted-foreground tabular-nums">
@@ -354,7 +345,7 @@ export function BlogSearch({ posts, initialQuery = "", title, intro }) {
           </p>
           <div>
             {results.map((post) => (
-              <SearchRow key={post.slug} post={post} query={q} count={viewCounts[post.slug]} />
+              <SearchRow key={post.slug} post={post} query={q} />
             ))}
           </div>
         </div>

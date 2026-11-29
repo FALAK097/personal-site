@@ -34,7 +34,7 @@ export function WideFigure(props) {
 
 export function Mark({ children }) {
   return (
-    <mark className="rounded-[0.25em] bg-clay-100 px-1 py-0.5 text-inherit decoration-clone dark:bg-clay-900/70">
+    <mark className="rounded-[0.25em] bg-clay-100 px-1 py-0.5 font-normal text-inherit decoration-clone dark:bg-clay-900/70">
       {children}
     </mark>
   );
@@ -188,7 +188,8 @@ export const mdxComponents = {
   },
   strong: ({ children, ...props }) => (
     <strong
-      className="box-decoration-clone rounded-[0.22em] bg-clay-100/65 px-1 py-0.5 font-semibold text-foreground dark:bg-clay-950/70"
+      className="box-decoration-clone rounded-[0.22em] bg-clay-100/65 px-1 py-0.5 font-normal text-foreground dark:bg-clay-950/70"
+      style={{ fontWeight: 400 }}
       {...props}
     >
       {children}

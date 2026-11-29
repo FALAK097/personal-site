@@ -111,7 +111,6 @@ export function ArticleHero({ slug, label }) {
       <canvas ref={canvasRef} className="absolute inset-0 size-full" aria-hidden="true" />
       <div className="absolute inset-x-5 bottom-5 flex items-end justify-between gap-4 sm:inset-x-7 sm:bottom-7">
         <span className="rounded-full border border-border/70 bg-background/75 px-3 py-1.5 font-mono text-[0.65rem] uppercase tracking-[0.14em] text-muted-foreground shadow-sm backdrop-blur-md">{label}</span>
-        <span className="hidden font-mono text-[0.62rem] uppercase tracking-[0.14em] text-muted-foreground/70 sm:block">Field notes · {String(hashSlug(slug)).slice(0, 6)}</span>
       </div>
     </div>
   );

@@ -46,7 +46,7 @@ export default async function WritingPage({ searchParams }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Navbar />
-      <main className="mx-auto w-full max-w-[900px] flex-1 px-5 pb-14 pt-12 sm:px-7 sm:pt-16">
+      <main className="page-main">
         <div className="space-y-10">
           <BlogSearch
             posts={posts}

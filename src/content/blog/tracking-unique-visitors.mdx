@@ -1,6 +1,6 @@
 ---
 title: "Building a Unique Visitors Counter with Upstash Redis and Next.js Server Actions"
-description: "How to build a cookie-free unique visitor counter in Next.js using Server Actions, Zod, and Upstash Redis—plus how I later migrated the same counter to Cloudflare D1."
+description: "How to build a cookie-free unique visitor counter in Next.js using Server Actions, Zod, and Upstash Redis, plus how I later migrated the same counter to Cloudflare D1."
 date: "2025-05-21"
 updated: "2026-11-23"
 tags:
@@ -42,9 +42,9 @@ npm install @upstash/redis zod
 
 The system has three pieces:
 
-1. **Redis Set** — stores deduplicated anonymous visitor UUIDs (`SADD` / `SCARD`)
-2. **Server Action** — validates the ID with Zod and caches the count for 60 seconds
-3. **Client Component** — creates a one-time `crypto.randomUUID()` and displays the total in the footer
+1. **Redis Set**: stores deduplicated anonymous visitor UUIDs (`SADD` / `SCARD`)
+2. **Server Action**: validates the ID with Zod and caches the count for 60 seconds
+3. **Client Component**: creates a one-time `crypto.randomUUID()` and displays the total in the footer
 
 ## Setting Up Upstash Redis
 
@@ -186,7 +186,7 @@ export async function trackUniqueVisitor(visitorId) {
 }
 ```
 
-The client component and Server Action signature (`uniqueVisitors(visitorId)`) stayed completely unchanged—only the backing storage swapped from Upstash Redis to SQLite in D1.
+The client component and Server Action signature (`uniqueVisitors(visitorId)`) stayed completely unchanged. Only the backing storage swapped from Upstash Redis to SQLite in D1.
 
 ## Wrap-Up
 

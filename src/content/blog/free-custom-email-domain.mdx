@@ -39,9 +39,9 @@ This is the exact $0 setup I run for **hi@falakgala.dev**: incoming mail forward
 
 Three separate layers handle your domain:
 
-1. **Domain Registrar** — where you *bought* the domain (GoDaddy, Namecheap, etc.)
-2. **Nameservers** — who *manages* your DNS records (we'll move DNS to Cloudflare)
-3. **Hosting** — where your website *lives* (stays untouched)
+1. **Domain Registrar**: where you *bought* the domain (GoDaddy, Namecheap, etc.)
+2. **Nameservers**: who *manages* your DNS records (we'll move DNS to Cloudflare)
+3. **Hosting**: where your website *lives* (stays untouched)
 
 Your domain stays registered wherever you bought it. Only DNS moves to Cloudflare, which gives you free Email Routing without breaking your site.
 
@@ -90,7 +90,7 @@ Click the verification link Cloudflare sends to your Gmail. Any email sent to **
 
 ## Step 4: Send From Your Custom Email Inside Gmail
 
-Receiving works—now configure Gmail to send *from* **hi@yourdomain.com** too.
+Receiving works. Now configure Gmail to send *from* **hi@yourdomain.com** too.
 
 ### Generate a Gmail App Password
 
@@ -114,7 +114,7 @@ Google blocks plain account passwords for SMTP, so create an app-specific one:
    - **Password:** the 16-character App Password
    - **Secured connection:** TLS
 6. Click **Add Account**.
-7. Gmail sends a verification email to **hi@yourdomain.com**, which forwards right into your inbox—enter the code or click the link to confirm.
+7. Gmail sends a verification email to **hi@yourdomain.com**, which forwards right into your inbox, enter the code or click the link to confirm.
 
 ### Make It Your Default Sender
 
@@ -126,5 +126,5 @@ Back under **Settings → Accounts and Import → Send mail as**, click **make d
 - **Outbound:** Gmail sends from `hi@yourdomain.com` over TLS.
 - **Recurring bill:** **$0**.
 
-Put it on your resume, GitHub profile, and cold outreach—small trust signals compound quickly when you're reaching out to hiring managers and clients.
+Put it on your resume, GitHub profile, and cold outreach, small trust signals compound quickly when you're reaching out to hiring managers and clients.
 

@@ -2,7 +2,7 @@
 title: "Every Developer Should Set Up Their Terminal Like This"
 date: "2026-11-23"
 updated: "2026-11-25"
-description: "Most developers slap a theme onto their terminal and call it a day. Here is the complete setup—Ghostty, Zsh, Powerlevel10k, eza, bat, ripgrep, fzf, zoxide, git-delta, and lazygit—that removes daily CLI friction."
+description: "Most developers slap a theme onto their terminal and call it a day. Here is the complete setup: Ghostty, Zsh, Powerlevel10k, eza, bat, ripgrep, fzf, zoxide, git-delta, and lazygit that removes daily CLI friction."
 tags:
   - Ghostty
   - Terminal
@@ -60,7 +60,7 @@ alpha-blending = linear-corrected
 
 - **`background = #171717` over Catppuccin Mocha:** Keeps Catppuccin's soft syntax palette while dropping the backdrop into a neutral charcoal that blends cleanly with dark editors.
 - **`background-opacity = 0.9` + `background-blur-radius = 12`:** Preserves spatial awareness behind the window without turning code into soup.
-- **`minimum-contrast = 3`:** Automatically boosts foreground luminance whenever background contrast drops too low—comments never vanish into bright windows behind Ghostty.
+- **`minimum-contrast = 3`:** Automatically boosts foreground luminance whenever background contrast drops too low, comments never vanish into bright windows behind Ghostty.
 - **`alpha-blending = linear-corrected` + `window-colorspace = display-p3`:** Prevents muddy text anti-aliasing on Retina displays and keeps colors accurate on Apple P3 panels.
 
 ### 2. Crisp Retina Typography
@@ -116,7 +116,7 @@ keybind = super+f=toggle_fullscreen
 
 Why those details pay off:
 
-- **`copy-on-select = clipboard` + `clipboard-trim-trailing-spaces = true`:** Highlight a token or URL and it lands straight on the macOS clipboard cleanly—no `Cmd+C`, no trailing spaces.
+- **`copy-on-select = clipboard` + `clipboard-trim-trailing-spaces = true`:** Highlight a token or URL and it lands straight on the macOS clipboard cleanly, no `Cmd+C`, no trailing spaces.
 - **`macos-option-as-alt = true`:** Makes `Alt+B`, `Alt+F`, Vim motions, and TUI shortcuts work natively instead of typing special characters.
 - **`macos-titlebar-style = tabs` + `macos-non-native-fullscreen = true`:** Instant fullscreen transitions without macOS Space animations. *(Tradeoff: non-native fullscreen removes the titlebar that `macos-titlebar-style = tabs` relies on, so entering fullscreen with multiple tabs open detaches the focused tab into its own window and leaves the other tabs behind. Drop `macos-non-native-fullscreen = true` if you prefer multi-tab native fullscreen.)*
 - **`term = xterm-256color`:** Prevents SSH targets without `xterm-ghostty` terminfo entries from breaking line editing.
@@ -145,7 +145,7 @@ source ~/.zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 Three small choices here save hundreds of micro-stumbles a week:
 
-- **Powerlevel10k Instant Prompt (`POWERLEVEL9K_MODE=ascii`):** New tabs open interactively before slow version checks finish—and using ASCII mode avoids broken font glyphs over SSH or containers.
+- **Powerlevel10k Instant Prompt (`POWERLEVEL9K_MODE=ascii`):** New tabs open interactively before slow version checks finish, and using ASCII mode avoids broken font glyphs over SSH or containers.
 - **`zsh-autosuggestions`:** Greys out your previous matching command inline as you type; pressing right-arrow accepts long test or deploy commands in one keystroke.
 - **`zsh-syntax-highlighting`:** Lights valid binaries up in green and flags typos or unclosed quotes in red *while* you are typing.
 
@@ -163,7 +163,7 @@ Once the terminal and shell are fast, upgrade the core UNIX verbs your fingers t
 
 ### 1. Better File Listings & Previews (`eza` + `bat`)
 
-Plain `ls` hides directory grouping and Git status, and plain `cat` dumps monochrome text into scrollback. Installing `eza` and `bat` fixes both immediately—and aliasing `ls`, `ll`, `la`, and `lt` means you never have to break existing muscle memory:
+Plain `ls` hides directory grouping and Git status, and plain `cat` dumps monochrome text into scrollback. Installing `eza` and `bat` fixes both immediately, and aliasing `ls`, `ll`, `la`, and `lt` means you never have to break existing muscle memory:
 
 ```zsh
 # eza (modern ls replacement)
@@ -207,7 +207,7 @@ The fastest `grep` replacement still wastes your time if you keep passing `--exc
 --glob=!**/.next/*
 ```
 
-Then combine **`ripgrep`** with **`fzf`** in one lightweight shell helper—so searching for a symbol gives you live interactive filtering with a preview line right inside Ghostty:
+Then combine **`ripgrep`** with **`fzf`** in one lightweight shell helper, so searching for a symbol gives you live interactive filtering with a preview line right inside Ghostty:
 
 ```zsh
 # fzf + ripgrep interactive search
@@ -230,7 +230,7 @@ Pair that with **`zoxide`** (`z proj` jumps straight to your most frequently use
 
 ## Layer 4: Git Workflows & Persistent Sessions (`lazygit`, `git-delta`, `tmux`, `neovim`)
 
-Reading raw `git log --stat` or typing repetitive `git rebase -i` commands slows down code review—especially when juggling multiple PR branches or reviewing agent-generated changes.
+Reading raw `git log --stat` or typing repetitive `git rebase -i` commands slows down code review, especially when juggling multiple PR branches or reviewing agent-generated changes.
 
 <Figure
   src="/writing/terminal-setup/lazygit-annotated.png"

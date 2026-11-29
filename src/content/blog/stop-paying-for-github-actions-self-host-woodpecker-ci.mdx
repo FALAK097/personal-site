@@ -2,7 +2,7 @@
 title: "Stop Overpaying for GitHub Actions: Self-Host Your CI With Woodpecker"
 date: "2026-10-19"
 updated: "2026-11-25"
-description: "How we moved PR checks, SDK contract tests, multi-stage Docker builds, and Dokploy deploys onto self-hosted Woodpecker CI—keeping only release publishing on GitHub Actions."
+description: "How we moved PR checks, SDK contract tests, multi-stage Docker builds, and Dokploy deploys onto self-hosted Woodpecker CI, keeping only release publishing on GitHub Actions."
 tags:
   - Woodpecker CI
   - GitHub Actions
@@ -13,7 +13,7 @@ image: "/writing/woodpecker-ci/woodpecker-pipeline-annotated.png"
 featured: true
 ---
 
-Once a private monorepo starts getting daily pull requests—alongside linters, OpenAPI schema checks, Node and Python SDK tests, and three multi-stage Docker builds on every merge—GitHub Actions stops feeling "essentially free."
+Once a private monorepo starts getting daily pull requests, alongside linters, OpenAPI schema checks, Node and Python SDK tests, and three multi-stage Docker builds on every merge, GitHub Actions stops feeling "essentially free."
 
 Private runner minutes disappear quickly, queued jobs slow down PR reviews, and every merge to `main` burns billing minutes rebuilding containers that could be built right on your own hardware.
 
@@ -82,7 +82,7 @@ Then enable **Trusted** (**Volumes** + **Security**) in the repository's Woodpec
 
 ### 2. Clean Up Ephemeral Buildx Builders (Even After `SIGKILL`)
 
-Sharing `/var/run/docker.sock` means failed or cancelled pipelines can leave stale Buildx builder containers running—and you cannot casually `docker system prune` a host daemon that also runs Dokploy.
+Sharing `/var/run/docker.sock` means failed or cancelled pipelines can leave stale Buildx builder containers running, and you cannot casually `docker system prune` a host daemon that also runs Dokploy.
 
 Store builder state inside `$CI_WORKSPACE` and attach a cleanup step using `status: [success, failure]`:
 
@@ -103,7 +103,7 @@ Store builder state inside `$CI_WORKSPACE` and attach a cleanup step using `stat
       - status: [success, failure]
 ```
 
-*(Write shell variables inside `commands` as `$${VAR}`—Woodpecker expands single `${VAR}` syntax before the shell runs.)*
+*(Write shell variables inside `commands` as `$${VAR}`: Woodpecker expands single `${VAR}` syntax before the shell runs.)*
 
 ### 3. Cap Agent Concurrency Before the Linux OOM Killer Hits (`137`)
 
@@ -156,7 +156,7 @@ Leaving `env=` out fixes silent secret/sourcemap build failures because `plugin-
 
 ## When Self-Hosting Woodpecker Makes Sense
 
-If your repo only runs a two-minute lint check a few times a week, stay on GitHub Actions' free tier—zero server maintenance wins.
+If your repo only runs a two-minute lint check a few times a week, stay on GitHub Actions' free tier: zero server maintenance wins.
 
 Once your stack runs multi-container database checks, SDK matrices, and multi-image Docker pushes on every merge, running Woodpecker CI on a $10–$20 VPS removes runner-minute bills and keeps local caches warm across builds.
 

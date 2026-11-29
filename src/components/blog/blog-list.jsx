@@ -1,7 +1,13 @@
+"use client";
+
 import { format } from "date-fns";
 import Link from "next/link";
+import { useArticleViewCounts } from "@/components/blog/article-view-count";
+import { formatViewCount } from "@/lib/article-views-core";
 
 export function BlogList({ posts }) {
+  const counts = useArticleViewCounts(posts.map((post) => post.slug));
+
   return (
     <div>
       <div>
@@ -27,6 +33,12 @@ export function BlogList({ posts }) {
                     </time>
                     <span>•</span>
                     <span>{post.readingTime} min read</span>
+                    <span>•</span>
+                    <span className="inline-flex min-w-[4.5rem] tabular-nums">
+                      {Number.isFinite(counts[post.slug])
+                        ? `${formatViewCount(counts[post.slug])} views`
+                        : "\u00a0"}
+                    </span>
                   </div>
                 </div>
               </Link>

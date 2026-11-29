@@ -22,9 +22,9 @@ None of the apps below add visual clutter. Each one deletes a real annoyance I k
   caption="How the 8 apps divide the workday: menu bar checks on the left, local runtimes in the middle, and keyboard plus sync utilities on the right."
 />
 
-*(For everyday macOS fixes outside dev tooling—mouse acceleration, camera previews, meeting transcription, and LAN file transfers—see [Part 2: 8 Underrated Mac Utilities That Quietly Fix Apple's Weirdest Defaults](/writing/underrated-mac-utilities-that-fix-macos-defaults).)*
+*(For everyday macOS fixes outside dev tooling, mouse acceleration, camera previews, meeting transcription, and LAN file transfers, see [Part 2: 8 Underrated Mac Utilities That Quietly Fix Apple's Weirdest Defaults](/writing/underrated-mac-utilities-that-fix-macos-defaults).)*
 
-## 1. OpenUsage — Track AI Quotas Before Mid-Task Throttling
+## 1. OpenUsage: Track AI Quotas Before Mid-Task Throttling
 
 If you rotate between Claude, Codex, Cursor, Copilot, OpenRouter, or Antigravity subscriptions, running into a 5-hour or weekly cap mid-branch wastes momentum fast.
 
@@ -40,7 +40,7 @@ If you rotate between Claude, Codex, Cursor, Copilot, OpenRouter, or Antigravity
 brew install --cask openusage
 ```
 
-## 2. Trimmy — Clean Multi-Line Terminal Pastes Automatically
+## 2. Trimmy: Clean Multi-Line Terminal Pastes Automatically
 
 Docs, LLM replies, and README files constantly wrap shell commands across multiple lines with `\` continuations and stray indentation. Pasting them raw into a shell often misfires halfway through.
 
@@ -50,7 +50,7 @@ Docs, LLM replies, and README files constantly wrap shell commands across multip
 brew install --cask steipete/tap/trimmy
 ```
 
-## 3. PortKiller — Free Stuck Local Ports in One Click
+## 3. PortKiller: Free Stuck Local Ports in One Click
 
 Running Next.js, FastAPI, Postgres, and isolated git worktrees at the same time guarantees orphaned processes squatting on `:3000`, `:5173`, or `:8080`.
 
@@ -60,7 +60,7 @@ Instead of running `lsof -i :3000` followed by `kill -9 <PID>` ten times a day, 
 brew install --cask portkiller
 ```
 
-## 4. Ghostty — Native GPU Rendering Without Visual Mud
+## 4. Ghostty: Native GPU Rendering Without Visual Mud
 
 Switching to [Ghostty](https://ghostty.org/) feels noticeably snappier than Electron terminals, and its P3 color handling, `minimum-contrast`, and linear-corrected alpha blending keep dark transparent panes legible next to bright browser windows.
 
@@ -68,25 +68,25 @@ Switching to [Ghostty](https://ghostty.org/) feels noticeably snappier than Elec
 brew install --cask ghostty
 ```
 
-I documented my full config—paired with Zsh, Powerlevel10k, `eza`, `bat`, `ripgrep`, `fzf`, `zoxide`, and `lazygit`—in [Every Developer Should Set Up Their Terminal Like This](/writing/every-developer-should-set-up-their-terminal-like-this).
+I documented my full config, paired with Zsh, Powerlevel10k, `eza`, `bat`, `ripgrep`, `fzf`, `zoxide`, and `lazygit`, in [Every Developer Should Set Up Their Terminal Like This](/writing/every-developer-should-set-up-their-terminal-like-this).
 
-## 5. OrbStack — Lightweight Docker and Linux VMs
+## 5. OrbStack: Lightweight Docker and Linux VMs
 
-Docker Desktop gets the job done until it quietly claims 8 GB of RAM and spins up fans on an unplugged laptop. **OrbStack** boots containers in seconds, sips battery at idle, and gives running services automatic `.orb.local` domains—handy when jumping between local Postgres, Redis, and Docker Compose stacks.
+Docker Desktop gets the job done until it quietly claims 8 GB of RAM and spins up fans on an unplugged laptop. **OrbStack** boots containers in seconds, sips battery at idle, and gives running services automatic `.orb.local` domains, handy when jumping between local Postgres, Redis, and Docker Compose stacks.
 
-## 6. Syncthing — Peer-to-Peer Sync With Zero Cloud Lock-In
+## 6. Syncthing: Peer-to-Peer Sync With Zero Cloud Lock-In
 
 I keep 200+ Obsidian Markdown notes synchronized directly across devices using [Syncthing](https://syncthing.net/). Files stay regular folders on disk and sync over encrypted device-to-device connections with no monthly storage subscription.
 
 Full setup details and conflict tips are in [How I Sync My Obsidian Notes Across Devices for Free Using Syncthing](/writing/sync-obsidian-notes-with-syncthing).
 
-## 7. Beekeeper Studio — Clean SQL Client Without Heavy Java Bloat
+## 7. Beekeeper Studio: Clean SQL Client Without Heavy Java Bloat
 
 When you just want to run a quick Postgres query, inspect a local SQLite database, or check rows in Neon without wrestling terminal column wrapping or waiting on a heavy database IDE, **Beekeeper Studio** opens quickly and keeps tabs, filters, and saved queries out of your way.
 
-## 8. Raycast — Keyboard-First Launcher, Clipboard, and Window Snapping
+## 8. Raycast: Keyboard-First Launcher, Clipboard, and Window Snapping
 
-Swapping Spotlight for [Raycast](https://www.raycast.com/) eliminates dozens of trackpad trips a day. Clipboard history, window tiling hotkeys, and extensions—including the **Coffee** extension if you want keyboard-triggered `caffeinate` rules without installing another menu bar app—keep everything one shortcut away.
+Swapping Spotlight for [Raycast](https://www.raycast.com/) eliminates dozens of trackpad trips a day. Clipboard history, window tiling hotkeys, and extensions, including the **Coffee** extension if you want keyboard-triggered `caffeinate` rules without installing another menu bar app, keep everything one shortcut away.
 
 ---
 

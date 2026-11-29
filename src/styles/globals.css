@@ -509,3 +509,12 @@
     }
   }
 }
+
+/* Slim, unobtrusive scrollbar for the article table of contents. */
+.toc-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, currentColor 22%, transparent) transparent;
+}
+.toc-scroll::-webkit-scrollbar { width: 4px; }
+.toc-scroll::-webkit-scrollbar-thumb { background: color-mix(in oklab, currentColor 22%, transparent); border-radius: 999px; }
+.toc-scroll::-webkit-scrollbar-track { background: transparent; }

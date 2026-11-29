@@ -46,10 +46,10 @@ export default function BlogDetail({ post, children, toc, prevPost, nextPost }) 
 
         <ArticleHero slug={post.slug} />
 
-        <h1 className="mt-8 max-w-[32ch] text-[1.65rem] font-medium leading-[1.2] tracking-[-0.025em] text-foreground sm:text-[2rem]">
+        <h1 className="mt-6 max-w-[34ch] text-xl font-medium leading-[1.25] tracking-[-0.02em] text-foreground sm:mt-8 sm:text-[1.75rem] sm:leading-[1.2]">
           {post.title}
         </h1>
-        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-xs uppercase tracking-[0.04em] text-muted-foreground/90">
+        <div className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-[0.68rem] uppercase sm:gap-x-3 sm:text-xs tracking-[0.04em] text-muted-foreground/90">
           <time dateTime={post.date}>{dateFormatter.format(new Date(post.date))}</time>
           <span aria-hidden="true">·</span>
           <span>{post.readingTime} min read</span>
@@ -57,14 +57,7 @@ export default function BlogDetail({ post, children, toc, prevPost, nextPost }) 
           <ArticleViewCount slug={post.slug} track />
           {post.updated ? <><span aria-hidden="true">·</span><span>Updated {dateFormatter.format(new Date(post.updated))}</span></> : null}
         </div>
-        {post.tags?.length ? (
-          <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs uppercase tracking-[0.04em] text-muted-foreground/70">
-            {post.tags.slice(0, 3).map((tag) => (
-              <span key={tag}>#{tag.toLowerCase().replace(/\s+/g, "-")}</span>
-            ))}
-          </div>
-        ) : null}
-        <p className="mt-6 max-w-[68ch] text-base leading-7 text-muted-foreground">
+        <p className="mt-5 max-w-[68ch] text-sm leading-6 text-muted-foreground sm:text-[0.95rem] sm:leading-7">
           {post.description}
         </p>
       </header>
@@ -72,8 +65,7 @@ export default function BlogDetail({ post, children, toc, prevPost, nextPost }) 
       <div className="mx-auto mt-14 grid w-full max-w-[1260px] items-start px-5 min-[1200px]:grid-cols-[minmax(160px,210px)_minmax(0,740px)_minmax(160px,210px)] min-[1200px]:gap-x-[30px]">
         <div className="hidden min-[1200px]:block" aria-hidden="true" />
         <article className="blog-prose prose prose-neutral min-w-0 max-w-[740px] dark:prose-invert prose-p:text-muted-foreground prose-li:text-muted-foreground prose-strong:text-foreground prose-code:font-medium prose-pre:my-0 prose-pre:bg-transparent">
-          <ArticleToc items={toc} variant="mobile" />
-          {children}
+                    {children}
         </article>
         <ArticleToc items={toc} />
       </div>

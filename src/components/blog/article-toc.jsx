@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
 export function ArticleToc({ items = [], variant = "desktop" }) {
@@ -9,6 +9,24 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
     [items],
   );
   const [activeId, setActiveId] = useState("");
+  const scrollRef = useRef(null);
+
+  // Keep the active entry visible inside the TOC's own scroll area, without
+  // ever scrolling the page itself.
+  useEffect(() => {
+    const container = scrollRef.current;
+    if (!container || !activeId || container.clientHeight === 0) return;
+    const active = container.querySelector('[aria-current="location"]');
+    if (!active) return;
+    const containerRect = container.getBoundingClientRect();
+    const activeRect = active.getBoundingClientRect();
+    const padding = 40;
+    if (activeRect.top >= containerRect.top + padding && activeRect.bottom <= containerRect.bottom - padding) return;
+    const top =
+      container.scrollTop + (activeRect.top - containerRect.top) - container.clientHeight / 2 + activeRect.height / 2;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    container.scrollTo({ top: Math.max(0, top), behavior: reduced ? "auto" : "smooth" });
+  }, [activeId]);
 
   useEffect(() => {
     const headings = links
@@ -50,12 +68,12 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
           const id = item.url.slice(1);
 
           return (
-            <li key={item.url} style={{ paddingLeft: `${Math.max(0, item.depth - 2) * 10}px` }}>
+            <li key={item.url} className="min-w-0" style={{ paddingLeft: `${Math.max(0, item.depth - 2) * 10}px` }}>
               <a
                 href={item.url}
                 aria-current={activeId === id ? "location" : undefined}
                 className={cn(
-                  "relative block py-1.5 pl-5 leading-[1.4] no-underline transition-colors",
+                  "relative block py-1.5 pl-5 pr-1 leading-[1.4] no-underline transition-colors [overflow-wrap:anywhere]",
                   activeId === id
                     ? "font-normal text-foreground before:absolute before:-left-px before:top-0 before:h-full before:border-l-2 before:border-clay-500"
                     : "text-muted-foreground hover:text-foreground",
@@ -79,18 +97,20 @@ export function ArticleToc({ items = [], variant = "desktop" }) {
             <span className="font-mono text-muted-foreground transition-transform group-open:rotate-45">+</span>
           </span>
         </summary>
-        <div className="mt-4 border-t border-border pt-4">{navigation}</div>
+        <div ref={scrollRef} className="toc-scroll mt-4 max-h-[50vh] overflow-y-auto overflow-x-hidden border-t border-border pt-4">{navigation}</div>
       </details>
     );
   }
 
   return (
     <aside
-      className="hidden max-h-[calc(100vh-8rem)] self-start overflow-y-auto pr-1 min-[1200px]:sticky min-[1200px]:top-24 min-[1200px]:block"
+      className="hidden max-h-[calc(100vh-8rem)] min-w-0 flex-col self-start min-[1200px]:sticky min-[1200px]:top-24 min-[1200px]:flex"
       aria-label="Table of contents"
     >
-      <p className="mb-4 text-xs font-medium uppercase tracking-[0.08em] text-foreground">On this page</p>
-      {navigation}
+      <p className="mb-4 shrink-0 text-xs font-medium uppercase tracking-[0.08em] text-foreground">On this page</p>
+      <div ref={scrollRef} className="toc-scroll min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain pr-1">
+        {navigation}
+      </div>
     </aside>
   );
 }

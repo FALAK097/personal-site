@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ImageResponse } from "next/og";
 import { getPostBySlug, getAllPosts } from "@/lib/blog-source";
+import { getArticleTheme } from "@/lib/article-theme";
 
 export const dynamic = "force-static";
 export const alt = "Falak Gala — engineering writing";
@@ -15,25 +16,6 @@ export async function generateStaticParams() {
 
 const geistBold = fs.readFileSync(path.join(process.cwd(), "node_modules/geist/dist/fonts/geist-sans/Geist-Bold.ttf"));
 const geistRegular = fs.readFileSync(path.join(process.cwd(), "node_modules/geist/dist/fonts/geist-sans/Geist-Regular.ttf"));
-
-const POST_STYLES = {
-  "every-developer-should-set-up-their-terminal-like-this": { accent: "#2563EB", secondary: "#0F766E", surface: "#EDF4FF" },
-  "free-custom-email-domain": { accent: "#EA580C", secondary: "#DB2777", surface: "#FFF1E8" },
-  "how-i-built-nextjs-blog": { accent: "#4F46E5", secondary: "#0284C7", surface: "#F0F1FF" },
-  "keep-your-mac-awake-while-ai-agents-code": { accent: "#B45309", secondary: "#DC2626", surface: "#FFF5DD" },
-  "mac-apps-for-developers-and-ai-workflows": { accent: "#0284C7", secondary: "#EA580C", surface: "#EAF7FC" },
-  "production-graph-rag-22000-multilingual-pdfs": { accent: "#0F766E", secondary: "#0891B2", surface: "#E9F7F4" },
-  "reclaim-mac-storage-and-battery-mole-aldente": { accent: "#047857", secondary: "#C2410C", surface: "#EAF7EE" },
-  "stop-paying-for-github-actions-self-host-woodpecker-ci": { accent: "#C2410C", secondary: "#334155", surface: "#FFF0E7" },
-  "sync-obsidian-notes-with-syncthing": { accent: "#4D7C0F", secondary: "#166534", surface: "#F2F8E8" },
-  "tracking-unique-visitors": { accent: "#BE123C", secondary: "#0369A1", surface: "#FFF0F3" },
-  "underrated-mac-utilities-that-fix-macos-defaults": { accent: "#0D9488", secondary: "#1D4ED8", surface: "#EAF8F6" },
-  "whatsapp-setup-guide-part-1": { accent: "#15803D", secondary: "#65A30D", surface: "#ECF8EE" },
-  "whatsapp-setup-guide-part-2": { accent: "#0891B2", secondary: "#2563EB", surface: "#EAF7FB" },
-  "zero-build-deployments-with-dokploy": { accent: "#D97706", secondary: "#1D4ED8", surface: "#FFF6DE" },
-};
-
-const FALLBACK_STYLE = { accent: "#176B87", secondary: "#3056D3", surface: "#EEF6F7" };
 
 function hash(value) {
   let result = 2166136261;
@@ -72,7 +54,7 @@ export default async function Image({ params }) {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
   const seed = hash(slug);
-  const style = POST_STYLES[slug] ?? FALLBACK_STYLE;
+  const style = getArticleTheme(slug);
   const { accent, secondary, surface } = style;
   const date = new Intl.DateTimeFormat("en-US", {
     month: "short",

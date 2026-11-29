@@ -36,8 +36,8 @@ export function ArticleViewCount({ slug, track = false, className = "" }) {
   }, [slug, track]);
 
   return (
-    <span className={`inline-flex min-w-[5.5rem] tabular-nums ${className}`}>
-      {formatViewCount(count)} views
+    <span className={`inline-flex tabular-nums ${className}`}>
+      {Number.isFinite(count) ? `${formatViewCount(count)} views` : "\u00a0"}
     </span>
   );
 }

@@ -1,17 +1,44 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { getArticleTheme, hashSlug, hexToRgb } from "@/lib/article-theme";
 
-function hashSlug(value) {
-  let hash = 2166136261;
-  for (let index = 0; index < value.length; index += 1) {
-    hash ^= value.charCodeAt(index);
-    hash = Math.imul(hash, 16777619);
-  }
-  return hash >>> 0;
+// 4x4 ordered-dither matrix: gives the halftone / pixel-grid texture.
+const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+const TAU = Math.PI * 2;
+
+// Deterministic 0..1 value per (seed, index) so every article gets its own terrain.
+function rand(seed, index) {
+  let value = Math.imul(seed ^ Math.imul(index + 1, 0x9e3779b1), 0x85ebca6b);
+  value ^= value >>> 13;
+  value = Math.imul(value, 0xc2b2ae35);
+  value ^= value >>> 16;
+  return (value >>> 0) / 4294967296;
 }
 
-export function ArticleHero({ slug, label }) {
+function buildTerrain(seed) {
+  const waves = (offset, base, amps) => ({
+    base,
+    slope: (rand(seed, offset) - 0.5) * 0.3,
+    layers: amps.map((amp, i) => ({
+      amp,
+      freq: [0.9, 2.1, 4.6][i] * (0.85 + rand(seed, offset + 1 + i) * 0.4),
+      phase: rand(seed, offset + 10 + i),
+      drift: (rand(seed, offset + 20 + i) > 0.5 ? 1 : -1) * [0.012, 0.009, 0.016][i],
+    })),
+  });
+  return { ridge: waves(0, 0.6, [0.13, 0.07, 0.03]), ghost: waves(40, 0.3, [0.1, 0.06, 0.025]) };
+}
+
+function sample(curve, x, t) {
+  let y = curve.base + (x - 0.5) * curve.slope;
+  for (const layer of curve.layers) {
+    y += layer.amp * Math.sin(TAU * (x * layer.freq + layer.phase + t * layer.drift));
+  }
+  return y;
+}
+
+export function ArticleHero({ slug }) {
   const canvasRef = useRef(null);
 
   useEffect(() => {
@@ -19,12 +46,14 @@ export function ArticleHero({ slug, label }) {
     if (!canvas) return undefined;
     const context = canvas.getContext("2d");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const seed = hashSlug(slug);
+    const terrain = buildTerrain(seed);
+    const [r, g, b] = hexToRgb(getArticleTheme(slug).accent);
     let visible = true;
     let frame = 0;
     let lastDraw = 0;
     let width = 0;
     let height = 0;
-    const seed = hashSlug(slug);
 
     const resize = () => {
       const rect = canvas.getBoundingClientRect();
@@ -35,28 +64,43 @@ export function ArticleHero({ slug, label }) {
       canvas.height = Math.round(height * ratio);
       context.setTransform(ratio, 0, 0, ratio, 0, 0);
     };
+
     const draw = (time = 0) => {
-      context.clearRect(0, 0, width, height);
+      if (!width || !height) return;
       const dark = document.documentElement.classList.contains("dark");
-      const ink = dark ? "124, 202, 255" : "28, 115, 172";
-      const columns = Math.max(24, Math.floor(width / 24));
-      const rows = Math.max(8, Math.floor(height / 23));
-      const phase = reducedMotion.matches ? 0 : time * 0.00042;
-      for (let row = 0; row <= rows; row += 1) {
-        for (let column = 0; column <= columns; column += 1) {
-          const x = (column / columns) * width;
-          const baseY = (row / rows) * height;
-          const waveA = Math.sin(column * 0.48 + row * 0.32 + phase * 7 + seed * 0.00001);
-          const waveB = Math.cos(column * 0.19 - row * 0.55 - phase * 4 + seed * 0.00003);
-          const y = baseY + (waveA + waveB) * 7;
-          const energy = (waveA + waveB + 2) / 4;
-          context.beginPath();
-          context.arc(x, y, 0.8 + energy * 2.1, 0, Math.PI * 2);
-          context.fillStyle = `rgba(${ink}, ${0.16 + energy * 0.55})`;
-          context.fill();
+      const mix = dark ? 0.3 : 0;
+      const color = [r, g, b].map((v) => Math.round(v + (255 - v) * mix)).join(", ");
+      const t = reducedMotion.matches ? 0 : time * 0.001;
+      const cell = width < 520 ? 5 : 6;
+      const cols = Math.ceil(width / cell);
+      const rows = Math.ceil(height / cell);
+      context.clearRect(0, 0, width, height);
+
+      const ridge = new Float32Array(cols);
+      const ghost = new Float32Array(cols);
+      for (let c = 0; c < cols; c += 1) {
+        const x = c / (cols - 1);
+        ridge[c] = sample(terrain.ridge, x, t);
+        ghost[c] = sample(terrain.ghost, x, t);
+      }
+
+      for (let row = 0; row < rows; row += 1) {
+        const y = row / (rows - 1);
+        for (let col = 0; col < cols; col += 1) {
+          const dr = y - ridge[col];
+          const dg = y - ghost[col];
+          let level = dr >= 0 ? 0.74 + 0.36 * Math.min(1, dr / 0.28) : 0.74 * Math.exp(dr / 0.17);
+          const ghostLevel = dg >= 0 ? 0.42 + 0.1 * Math.min(1, dg / 0.2) : 0.42 * Math.exp(dg / 0.09);
+          level = Math.max(level, ghostLevel, 0.1);
+          const threshold = (BAYER[(row & 3) * 4 + (col & 3)] + 0.5) / 16;
+          if (level <= threshold) continue;
+          const size = cell * Math.min(0.88, 0.5 + 0.34 * level);
+          context.fillStyle = `rgba(${color}, ${Math.min(0.95, 0.55 + 0.4 * level)})`;
+          context.fillRect(col * cell, row * cell, size, size);
         }
       }
     };
+
     const tick = (time) => {
       if (!visible || reducedMotion.matches) {
         frame = 0;
@@ -69,20 +113,22 @@ export function ArticleHero({ slug, label }) {
       frame = window.requestAnimationFrame(tick);
     };
     const start = () => {
-      if (visible && !reducedMotion.matches && !frame) {
-        frame = window.requestAnimationFrame(tick);
-      }
+      if (visible && !reducedMotion.matches && !frame) frame = window.requestAnimationFrame(tick);
     };
     const stop = () => {
       if (frame) window.cancelAnimationFrame(frame);
       frame = 0;
     };
+
     const observer = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
       if (visible) start();
       else stop();
     });
-    const resizeObserver = new ResizeObserver(() => { resize(); draw(performance.now()); });
+    const resizeObserver = new ResizeObserver(() => {
+      resize();
+      draw(performance.now());
+    });
     const themeObserver = new MutationObserver(() => draw(performance.now()));
     const onMotionChange = () => {
       draw(performance.now());
@@ -107,11 +153,8 @@ export function ArticleHero({ slug, label }) {
   }, [slug]);
 
   return (
-    <div className="relative mx-auto mt-10 h-[250px] max-w-[1020px] overflow-hidden rounded-[1.6rem] border border-border/70 bg-muted/30 sm:h-[330px]">
+    <div className="relative aspect-[16/10] w-full overflow-hidden sm:aspect-[2/1]">
       <canvas ref={canvasRef} className="absolute inset-0 size-full" aria-hidden="true" />
-      <div className="absolute inset-x-5 bottom-5 flex items-end justify-between gap-4 sm:inset-x-7 sm:bottom-7">
-        <span className="rounded-full border border-border/70 bg-background/75 px-3 py-1.5 font-mono text-[0.65rem] uppercase tracking-[0.14em] text-muted-foreground shadow-sm backdrop-blur-md">{label}</span>
-      </div>
     </div>
   );
 }

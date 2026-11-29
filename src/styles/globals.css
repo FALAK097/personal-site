@@ -380,6 +380,44 @@
 }
 
 @layer components {
+  .blog-prose {
+    font-size: 1.075rem;
+    line-height: 1.78;
+  }
+
+  .blog-prose > p,
+  .blog-prose > ul,
+  .blog-prose > ol {
+    margin-top: 1.45em;
+    margin-bottom: 1.45em;
+  }
+
+  .blog-prose > :first-child {
+    margin-top: 0;
+  }
+
+  .blog-prose li::marker {
+    color: var(--color-clay-600);
+  }
+
+  .blog-prose hr {
+    margin-block: 4.5rem;
+    border-color: hsl(var(--border));
+  }
+
+  .blog-prose .article-wide {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  @media (min-width: 900px) {
+    .blog-prose .article-wide {
+      margin-left: -3.5rem;
+      margin-right: -3.5rem;
+      max-width: calc(100% + 7rem);
+    }
+  }
+
   .blog-prose :not(pre) > code {
     @apply rounded-md border border-border bg-muted px-1.5 py-0.5 text-[0.88em] font-medium text-foreground;
   }
@@ -406,6 +444,12 @@
   .blog-prose img {
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .blog-prose a:focus-visible {
+    border-radius: 2px;
+    outline: 2px solid var(--color-clay-500);
+    outline-offset: 3px;
   }
 
   :root:not(.dark) .blog-prose pre[style*="--shiki-light"] {

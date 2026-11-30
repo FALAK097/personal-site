@@ -83,6 +83,10 @@ export function Footer() {
           <a href="/llms.txt" className="underline-offset-4 hover:underline">
             llms.txt
           </a>
+          {" · "}
+          <a href="/site-map" className="underline-offset-4 hover:underline">
+            site map
+          </a>
         </p>
       </div>
       <FooterSeascape />

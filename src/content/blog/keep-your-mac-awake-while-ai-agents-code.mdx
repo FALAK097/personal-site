@@ -1,8 +1,8 @@
 ---
-title: "Never Wake Up to a Stalled Coding Agent (Amphetamine, Raycast & caffeinate)"
+title: "How to Keep Your Mac Awake for AI Agents on macOS"
 date: "2026-11-06"
-updated: "2026-11-25"
-description: "Stop macOS from putting your display or CPU to sleep mid-build without changing global power settings. How to keep your Mac awake using Amphetamine, Raycast's Coffee extension, or built-in caffeinate."
+updated: "2026-11-30"
+description: "Keep AI agents, builds, and migrations running on macOS with Amphetamine, Raycast Coffee, or the built-in caffeinate command, without changing global sleep settings."
 tags:
   - macOS
   - Amphetamine
@@ -17,6 +17,16 @@ Leave an AI coding agent, Docker build, or database migration running while you 
 The obvious fix, setting System Settings to **Never sleep**, backfires the first time you close your laptop or toss it into a bag and pull out a hot battery at 4%.
 
 What you want instead is temporary wakefulness scoped to the work you are doing right now. On macOS, there are three ways to handle it cleanly depending on whether you want a dedicated menu bar app, an extension inside Raycast, or a single terminal flag.
+
+## How Do You Keep a Mac Awake While an AI Agent Runs?
+
+When the work starts from a terminal, run the job through `caffeinate` so the sleep assertion ends with the process:
+
+```bash
+caffeinate -i <your-command>
+```
+
+Use Raycast Coffee or Amphetamine when you want a visible timer, menu bar control, or an app-based trigger. All three approaches are temporary; they let normal sleep behaviour return when the command, timer, or session ends.
 
 <Figure
   src="/writing/keep-mac-awake/amphetamine-caffeinate-flow.png"
@@ -59,7 +69,7 @@ The commands worth assigning a hotkey or alias to:
 - **`Caffeinate While`:** Tie wakefulness to an app process, as soon as you quit the build tool or agent window, sleep resumes.
 - **`Schedule Caffeination` + `Caffeinate Status Menu Bar`:** Create repeating desk-hours rules and inspect whether Coffee or an external CLI `caffeinate` process is currently holding your Mac awake.
 
-If your lid stays closed on a dock, open Coffee's extension settings and toggle **Prevent system sleep on AC power** (`caffeinate -s`) as well.
+If you use a supported closed-display desk setup, Coffee's **Prevent system sleep on AC power** option (`caffeinate -s`) can keep the session active while plugged in. It does not make a closed Mac safe to run in a bag.
 
 ---
 
@@ -70,7 +80,7 @@ If you do not want a menu bar utility *or* a Raycast extension, macOS ships `/us
 The safest way to use it is to wrap a single command directly:
 
 ```bash
-caffeinate -dis pnpm build && pnpm deploy
+caffeinate -dis pnpm build
 ```
 
 Because `caffeinate` wraps that child command, **the assertion drops the moment the command exits**, even if the build fails. You can never accidentally leave your Mac awake overnight.
@@ -114,5 +124,19 @@ pmset -g assertions
 - **Use [Amphetamine](https://amphetamine.macupdate.com/)** if you want a dedicated menu bar app focused on keeping your display awake with automated app, AC-power, and monitor triggers.
 - **Use Raycast's [Coffee](https://www.raycast.com/mooxl/coffee) extension** if you already launch everything through Raycast and want `Caffeinate for ...`, `Caffeinate Until`, and `Caffeinate While` without installing another app.
 - **Use `caffeinate -dis <command>`** inside Ghostty when you want zero setup and sleep prevention strictly tied to one running job.
+
+## Common Questions
+
+### How Do I Stop `caffeinate`?
+
+Press `Control-C` in the terminal where it is running. A timed command stops when its `-t` duration expires, and a command-scoped session stops when that command exits.
+
+### Does `caffeinate` Work With the MacBook Lid Closed?
+
+Do not treat `caffeinate` as a closed-lid override. Closing a MacBook normally invokes its own sleep behaviour, and a running assertion does not make it safe to leave the computer closed in a bag. Use an open, ventilated Mac for unattended work unless you have a supported desk setup designed for closed-display operation.
+
+### Does Keeping a Mac Awake Use More Battery?
+
+Yes. Preventing idle sleep keeps more of the system active for longer. Prefer a command-scoped session or a timer, plug in for long jobs when practical, and stop the assertion when the work finishes.
 
 For the rest of a reliable local dev setup, pair this with [Mole and AlDente](/writing/reclaim-mac-storage-and-battery-mole-aldente) to keep caches cleared and battery charging capped on AC power, [Every Developer Should Set Up Their Terminal Like This](/writing/every-developer-should-set-up-their-terminal-like-this), and [8 Mac Apps for Dev and AI Workflows](/writing/mac-apps-for-developers-and-ai-workflows).

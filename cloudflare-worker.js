@@ -1,3 +1,4 @@
+import { handleMorrowoodContact } from "./src/lib/morrowood-contact.js";
 // OpenNext generates ./.open-next/worker.js at build time.
 // @ts-ignore
 import nextWorker from "./.open-next/worker.js";
@@ -25,6 +26,9 @@ function appendVaryAccept(headers) {
 
 export default {
   async fetch(request, env, ctx) {
+    if (new URL(request.url).pathname === "/internal/morrowood-contact") {
+      return handleMorrowoodContact(request, env);
+    }
     const response = await nextWorker.fetch(request, env, ctx);
     const headers = new Headers(response.headers);
 

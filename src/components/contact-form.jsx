@@ -58,6 +58,8 @@ export function ContactForm() {
             {...register("name")}
             disabled={loading}
             placeholder="Your name"
+            maxLength={100}
+            autoComplete="name"
             className="shadow-none"
           />
           {errors.name && (
@@ -68,6 +70,9 @@ export function ContactForm() {
           <label className="text-sm font-medium" htmlFor="email">Email</label>
           <Input
             id="email"
+            type="email"
+            autoComplete="email"
+            maxLength={254}
             {...register("email")}
             disabled={loading}
             placeholder="you@company.com"
@@ -85,6 +90,7 @@ export function ContactForm() {
           {...register("subject")}
           disabled={loading}
           placeholder="One line about the work"
+          maxLength={160}
           className="shadow-none"
         />
         {errors.subject && (
@@ -98,6 +104,7 @@ export function ContactForm() {
           {...register("message")}
           disabled={loading}
           placeholder="The problem, timeline, and what success looks like"
+          maxLength={5000}
           className="min-h-36 resize-y shadow-none"
         />
         {errors.message && (

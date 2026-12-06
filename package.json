@@ -10,7 +10,8 @@
     "postinstall": "fumadocs-mdx",
     "build:cf": "opennextjs-cloudflare build",
     "migrate:visitors": "node scripts/migrate-upstash-visitors-to-d1.mjs",
-    "import:article-views": "node scripts/import-cloudflare-article-views.mjs"
+    "import:article-views": "node scripts/import-cloudflare-article-views.mjs",
+    "test:contact": "node --test tests/contact-security.test.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.9.1",

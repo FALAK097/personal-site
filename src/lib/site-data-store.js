@@ -90,5 +90,9 @@ export async function incrementRateLimit(key, windowSeconds) {
     },
   ]);
 
-  return Number(results[3]?.results?.[0]?.attempts ?? 0);
+  const attempts = Number(results[3]?.results?.[0]?.attempts);
+  if (results.some(result => !result.success) || !Number.isSafeInteger(attempts) || attempts < 1) {
+    throw new Error("Contact rate limiter is unavailable.");
+  }
+  return attempts;
 }

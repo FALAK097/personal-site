@@ -79,6 +79,10 @@ export function Footer() {
           <div className="footer-socials"><SocialLinks /></div>
         </div>
         <p className="footer-signoff">
+          Founder of <a href="https://morrowoodstudio.dev" className="underline-offset-4 hover:underline">Morrowood Studio</a>
+          {" · "}Building <a href="https://waitlyze.com" className="underline-offset-4 hover:underline">Waitlyze</a>
+        </p>
+        <p className="footer-signoff">
           {LAST_UPDATED ? <>Last updated · {LAST_UPDATED} · </> : null}
           <a href="/llms.txt" className="underline-offset-4 hover:underline">
             llms.txt

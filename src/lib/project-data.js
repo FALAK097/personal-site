@@ -29,7 +29,7 @@ export const projects = [
     id: "waitlyze",
     title: "Waitlyze",
     description:
-      "Launch branded waitlist pages or embeds, grow signups with verified referral loops and rewards, automate emails, and track real-time analytics.",
+      "Build branded forms and waitlists, collect feedback, applications, and signups, then review responses, form insights, and referrals in one workspace.",
     tags: [
       "JavaScript",
       "React.js",

@@ -47,7 +47,7 @@ AI-powered outbound caller that pre-qualifies leads with life-like conversations
 
 ## Waitlyze
 
-Launch branded waitlist pages or embeds, grow signups with verified referral loops and rewards, automate emails, and track real-time analytics.
+Build branded forms and waitlists, collect feedback, applications, and signups, then review responses, form insights, and referrals in one workspace.
 
 ### Tech Stack
 
@@ -75,7 +75,7 @@ Launch branded waitlist pages or embeds, grow signups with verified referral loo
 
 [Live Demo](https://waitlyze.com)
 
-![Waitlyze](https://falakgala.dev/_next/image?url=%2Fprojects%2Fwaitlyze.png&w=3840&q=75)
+![Waitlyze forms and waitlists](https://falakgala.dev/_next/image?url=%2Fprojects%2Fwaitlyze.png&w=3840&q=75)
 
 ## Glyph
 

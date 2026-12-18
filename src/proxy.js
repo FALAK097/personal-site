@@ -60,7 +60,7 @@ function withSecurityAndVaryHeaders(response) {
   return response;
 }
 
-export function middleware(request) {
+export function proxy(request) {
   const host = (
     request.headers.get("x-forwarded-host") ||
     request.headers.get("host") ||

@@ -5,12 +5,33 @@ import { ProjectList } from "@/components/project-list";
 import { projects } from "@/lib/project-data";
 import { createMetadata } from "@/lib/metadata";
 
-export const metadata = createMetadata({
+const projectsDescription =
+  "Projects by Falak Gala: production AI systems, developer tools, and SaaS products, including Waitlyze, a form builder and launch waitlist platform.";
+const waitlyzeShareImage = {
+  url: "/projects/waitlyze.png",
+  width: 1734,
+  height: 907,
+  alt: "Waitlyze form builder and waitlist platform for forms, referrals, responses, and analytics.",
+};
+const projectsMetadata = createMetadata({
   title: "AI, SaaS & Developer Projects",
-  description:
-    "Explore production AI systems, SaaS products, desktop apps, and Next.js projects built by software and AI engineer Falak Gala.",
+  description: projectsDescription,
   path: "/projects",
 });
+
+export const metadata = {
+  ...projectsMetadata,
+  openGraph: {
+    ...projectsMetadata.openGraph,
+    description: projectsDescription,
+    images: [waitlyzeShareImage],
+  },
+  twitter: {
+    ...projectsMetadata.twitter,
+    description: projectsDescription,
+    images: [waitlyzeShareImage],
+  },
+};
 
 export default function ProjectsPage() {
   const jsonLd = {

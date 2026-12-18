@@ -16,13 +16,13 @@ export function authorizedRelay(request, token) {
 }
 
 // Morrowood invokes this via a service binding. A shared runtime secret also protects
-// the same URL on the portfolio's public hostname. Gmail credentials stay in this Worker.
+// the same URL on the portfolio's public hostname. Cloudflare SMTP credentials stay in this Worker.
 export async function handleMorrowoodContact(request, env) {
   const json = (body, status) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
   if (!authorizedRelay(request, env.MORROWOOD_CONTACT_TOKEN)) return json({ error: "Not found" }, 404);
   if (request.method !== "POST") return json({ error: "Method not allowed" }, 405);
   if (request.headers.get("content-type") !== "application/json") return json({ error: "Expected JSON" }, 415);
-  if (!env.GMAIL_USER || !env.GMAIL_APP_PASSWORD) return json({ error: "Mail unavailable" }, 503);
+  if (!env.MORROWOOD_EMAIL_TOKEN) return json({ error: "Mail unavailable" }, 503);
   let transport;
   try {
     const reader = request.body?.getReader();
@@ -43,12 +43,12 @@ export async function handleMorrowoodContact(request, env) {
     if (!parsed.success) return json({ error: "Invalid fields" }, 400);
     const { name, email, message } = parsed.data;
     transport = nodemailer.createTransport({
-      service: "gmail",
-      auth: { user: env.GMAIL_USER, pass: env.GMAIL_APP_PASSWORD },
+      host: "smtp.mx.cloudflare.net", port: 465, secure: true,
+      auth: { user: "api_token", pass: env.MORROWOOD_EMAIL_TOKEN },
       connectionTimeout: 10000, greetingTimeout: 10000, socketTimeout: 15000,
     });
     const result = await transport.sendMail({
-      from: env.GMAIL_USER, to: env.GMAIL_USER, replyTo: email,
+      from: "Morrowood Studio <hi@morrowoodstudio.dev>", to: "hi@morrowoodstudio.dev", replyTo: email,
       subject: "[Morrowood] Project enquiry",
       text: "Name: " + name + "\nEmail: " + email + "\n\n" + message,
     });

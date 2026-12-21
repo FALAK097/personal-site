@@ -1,0 +1,5171 @@
+{
+  "daily_current": {"site_url":"sc-domain:falakgala.dev","date_range":{"start":"2026-11-22","end":"2026-12-19"},"search_type":"web","scope":"overall","dimensions":["date"],"filters_applied":[],"pagination":{"start_row":0,"row_count":28,"has_more":false,"next_start_row":null},"freshness":{"data_state":"final","settled_through":"2026-12-19","window_includes_unsettled_days":false},"rows":[{"date":"2026-11-23","clicks":3,"impressions":76,"ctr":0.0395,"position":8.1},{"date":"2026-11-26","clicks":2,"impressions":176,"ctr":0.0114,"position":27},{"date":"2026-11-30","clicks":2,"impressions":144,"ctr":0.0139,"position":8.4},{"date":"2026-11-24","clicks":1,"impressions":45,"ctr":0.0222,"position":8.8},{"date":"2026-11-28","clicks":1,"impressions":116,"ctr":0.0086,"position":18.9},{"date":"2026-12-01","clicks":1,"impressions":150,"ctr":0.0067,"position":11.7},{"date":"2026-12-04","clicks":1,"impressions":250,"ctr":0.004,"position":26.4},{"date":"2026-12-06","clicks":1,"impressions":147,"ctr":0.0068,"position":8.4},{"date":"2026-12-08","clicks":1,"impressions":111,"ctr":0.009,"position":14.8},{"date":"2026-12-09","clicks":1,"impressions":87,"ctr":0.0115,"position":16.7},{"date":"2026-12-11","clicks":1,"impressions":46,"ctr":0.0217,"position":9.6},{"date":"2026-12-12","clicks":1,"impressions":50,"ctr":0.02,"position":7.5},{"date":"2026-12-15","clicks":1,"impressions":127,"ctr":0.0079,"position":29.7},{"date":"2026-12-16","clicks":1,"impressions":42,"ctr":0.0238,"position":6.6},{"date":"2026-11-22","clicks":0,"impressions":70,"ctr":0,"position":8.7},{"date":"2026-11-25","clicks":0,"impressions":46,"ctr":0,"position":10.5},{"date":"2026-11-27","clicks":0,"impressions":148,"ctr":0,"position":26.1},{"date":"2026-11-29","clicks":0,"impressions":128,"ctr":0,"position":10.3},{"date":"2026-12-02","clicks":0,"impressions":132,"ctr":0,"position":15.1},{"date":"2026-12-03","clicks":0,"impressions":264,"ctr":0,"position":28.1},{"date":"2026-12-05","clicks":0,"impressions":165,"ctr":0,"position":17.6},{"date":"2026-12-07","clicks":0,"impressions":197,"ctr":0,"position":17.4},{"date":"2026-12-10","clicks":0,"impressions":60,"ctr":0,"position":12.2},{"date":"2026-12-13","clicks":0,"impressions":64,"ctr":0,"position":12.7},{"date":"2026-12-14","clicks":0,"impressions":67,"ctr":0,"position":15.5},{"date":"2026-12-17","clicks":0,"impressions":45,"ctr":0,"position":6.6},{"date":"2026-12-18","clicks":0,"impressions":35,"ctr":0,"position":14},{"date":"2026-12-19","clicks":0,"impressions":44,"ctr":0,"position":13.4}]},
+  "daily_previous": {"site_url":"sc-domain:falakgala.dev","date_range":{"start":"2026-10-25","end":"2026-11-21"},"search_type":"web","scope":"overall","dimensions":["date"],"filters_applied":[],"pagination":{"start_row":0,"row_count":28,"has_more":false,"next_start_row":null},"freshness":{"data_state":"final","settled_through":"2026-12-19","window_includes_unsettled_days":false},"rows":[{"date":"2026-11-15","clicks":2,"impressions":28,"ctr":0.0714,"position":7.3},{"date":"2026-11-07","clicks":1,"impressions":3,"ctr":0.3333,"position":9.7},{"date":"2026-11-16","clicks":1,"impressions":29,"ctr":0.0345,"position":9.1},{"date":"2026-11-18","clicks":1,"impressions":26,"ctr":0.0385,"position":9.6},{"date":"2026-10-25","clicks":0,"impressions":3,"ctr":0,"position":1},{"date":"2026-10-26","clicks":0,"impressions":6,"ctr":0,"position":13},{"date":"2026-10-27","clicks":0,"impressions":3,"ctr":0,"position":4.7},{"date":"2026-10-28","clicks":0,"impressions":5,"ctr":0,"position":7.4},{"date":"2026-10-29","clicks":0,"impressions":6,"ctr":0,"position":5.3},{"date":"2026-10-30","clicks":0,"impressions":8,"ctr":0,"position":5.1},{"date":"2026-10-31","clicks":0,"impressions":2,"ctr":0,"position":6},{"date":"2026-11-01","clicks":0,"impressions":5,"ctr":0,"position":6.8},{"date":"2026-11-02","clicks":0,"impressions":5,"ctr":0,"position":2.8},{"date":"2026-11-03","clicks":0,"impressions":5,"ctr":0,"position":24.2},{"date":"2026-11-04","clicks":0,"impressions":3,"ctr":0,"position":4.7},{"date":"2026-11-05","clicks":0,"impressions":6,"ctr":0,"position":2},{"date":"2026-11-06","clicks":0,"impressions":5,"ctr":0,"position":18.4},{"date":"2026-11-08","clicks":0,"impressions":7,"ctr":0,"position":9},{"date":"2026-11-09","clicks":0,"impressions":5,"ctr":0,"position":5},{"date":"2026-11-10","clicks":0,"impressions":7,"ctr":0,"position":17.4},{"date":"2026-11-11","clicks":0,"impressions":6,"ctr":0,"position":6},{"date":"2026-11-12","clicks":0,"impressions":1,"ctr":0,"position":10},{"date":"2026-11-13","clicks":0,"impressions":3,"ctr":0,"position":19.7},{"date":"2026-11-14","clicks":0,"impressions":5,"ctr":0,"position":7.8},{"date":"2026-11-17","clicks":0,"impressions":37,"ctr":0,"position":7.8},{"date":"2026-11-19","clicks":0,"impressions":36,"ctr":0,"position":10.1},{"date":"2026-11-20","clicks":0,"impressions":68,"ctr":0,"position":8.5},{"date":"2026-11-21","clicks":0,"impressions":79,"ctr":0,"position":9.1}]},
+  "page": {
+    "site_url": "sc-domain:falakgala.dev",
+    "search_type": "web",
+    "scope": "overall",
+    "filter_lists": [],
+    "period1": {
+      "start": "2026-11-22",
+      "end": "2026-12-19",
+      "rows_capped": false,
+      "freshness": {
+        "data_state": "all",
+        "settled_through": "2026-12-19",
+        "window_includes_unsettled_days": false
+      }
+    },
+    "period2": {
+      "start": "2026-10-25",
+      "end": "2026-11-21",
+      "rows_capped": false,
+      "freshness": {
+        "data_state": "all",
+        "settled_through": "2026-12-19",
+        "window_includes_unsettled_days": false
+      }
+    },
+    "warnings": [],
+    "dimensions": [
+      "page"
+    ],
+    "total_items": 48,
+    "beyond_row_limit_items": 0,
+    "showing": 48,
+    "comparison": [
+      {
+        "key": [
+          "https://falakgala.dev/writing/sync-obsidian-notes-with-syncthing"
+        ],
+        "status": "both",
+        "p1_clicks": 8,
+        "p2_clicks": 3,
+        "click_diff": 5,
+        "click_pct": 166.7,
+        "p1_impressions": 1759,
+        "p2_impressions": 231,
+        "imp_diff": 1528,
+        "imp_pct": 661.5,
+        "p1_ctr": 0.0045,
+        "p2_ctr": 0.013,
+        "ctr_diff": -0.0084,
+        "p1_position": 12.7,
+        "p2_position": 7.7,
+        "position_diff": -5
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/every-developer-should-set-up-their-terminal-like-this"
+        ],
+        "status": "new",
+        "p1_clicks": 2,
+        "p2_clicks": 0,
+        "click_diff": 2,
+        "click_pct": null,
+        "p1_impressions": 318,
+        "p2_impressions": 0,
+        "imp_diff": 318,
+        "imp_pct": null,
+        "p1_ctr": 0.0063,
+        "p2_ctr": 0,
+        "ctr_diff": 0.0063,
+        "p1_position": 33.9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/reclaim-mac-storage-and-battery-mole-aldente"
+        ],
+        "status": "new",
+        "p1_clicks": 2,
+        "p2_clicks": 0,
+        "click_diff": 2,
+        "click_pct": null,
+        "p1_impressions": 89,
+        "p2_impressions": 0,
+        "imp_diff": 89,
+        "imp_pct": null,
+        "p1_ctr": 0.0225,
+        "p2_ctr": 0,
+        "ctr_diff": 0.0225,
+        "p1_position": 12.3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/whatsapp-setup-guide-part-1"
+        ],
+        "status": "both",
+        "p1_clicks": 1,
+        "p2_clicks": 0,
+        "click_diff": 1,
+        "click_pct": null,
+        "p1_impressions": 145,
+        "p2_impressions": 12,
+        "imp_diff": 133,
+        "imp_pct": 1108.3,
+        "p1_ctr": 0.0069,
+        "p2_ctr": 0,
+        "ctr_diff": 0.0069,
+        "p1_position": 29.7,
+        "p2_position": 20.2,
+        "position_diff": -9.6
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 1,
+        "click_diff": -1,
+        "click_pct": -100,
+        "p1_impressions": 9,
+        "p2_impressions": 4,
+        "imp_diff": 5,
+        "imp_pct": 125,
+        "p1_ctr": 0,
+        "p2_ctr": 0.25,
+        "ctr_diff": -0.25,
+        "p1_position": 22.6,
+        "p2_position": 4.5,
+        "position_diff": -18.1
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/stop-paying-for-github-actions-self-host-woodpecker-ci"
+        ],
+        "status": "new",
+        "p1_clicks": 1,
+        "p2_clicks": 0,
+        "click_diff": 1,
+        "click_pct": null,
+        "p1_impressions": 38,
+        "p2_impressions": 0,
+        "imp_diff": 38,
+        "imp_pct": null,
+        "p1_ctr": 0.0263,
+        "p2_ctr": 0,
+        "ctr_diff": 0.0263,
+        "p1_position": 31,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/keep-your-mac-awake-while-ai-agents-code"
+        ],
+        "status": "new",
+        "p1_clicks": 1,
+        "p2_clicks": 0,
+        "click_diff": 1,
+        "click_pct": null,
+        "p1_impressions": 182,
+        "p2_impressions": 0,
+        "imp_diff": 182,
+        "imp_pct": null,
+        "p1_ctr": 0.0055,
+        "p2_ctr": 0,
+        "ctr_diff": 0.0055,
+        "p1_position": 9.3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/mac-apps-for-developers-and-ai-workflows"
+        ],
+        "status": "new",
+        "p1_clicks": 1,
+        "p2_clicks": 0,
+        "click_diff": 1,
+        "click_pct": null,
+        "p1_impressions": 64,
+        "p2_impressions": 0,
+        "imp_diff": 64,
+        "imp_pct": null,
+        "p1_ctr": 0.0156,
+        "p2_ctr": 0,
+        "ctr_diff": 0.0156,
+        "p1_position": 29.2,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/whatsapp-setup-guide-part-2"
+        ],
+        "status": "both",
+        "p1_clicks": 1,
+        "p2_clicks": 0,
+        "click_diff": 1,
+        "click_pct": null,
+        "p1_impressions": 71,
+        "p2_impressions": 6,
+        "imp_diff": 65,
+        "imp_pct": 1083.3,
+        "p1_ctr": 0.0141,
+        "p2_ctr": 0,
+        "ctr_diff": 0.0141,
+        "p1_position": 42,
+        "p2_position": 8.5,
+        "position_diff": -33.5
+      },
+      {
+        "key": [
+          "https://falakgala.dev/bookmarks"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 1,
+        "click_diff": -1,
+        "click_pct": -100,
+        "p1_impressions": 20,
+        "p2_impressions": 23,
+        "imp_diff": -3,
+        "imp_pct": -13,
+        "p1_ctr": 0,
+        "p2_ctr": 0.0435,
+        "ctr_diff": -0.0435,
+        "p1_position": 17.1,
+        "p2_position": 12.7,
+        "position_diff": -4.3
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/whatsapp-setup-guide-part-1#oauth-vs-system-user-tokens"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/free-custom-email-domain"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 16,
+        "imp_diff": -14,
+        "imp_pct": -87.5,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": 11.6,
+        "position_diff": 1.6
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/production-graph-rag-22000-multilingual-pdfs"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 26,
+        "p2_impressions": 9,
+        "imp_diff": 17,
+        "imp_pct": 188.9,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 47.1,
+        "p2_position": 6.1,
+        "position_diff": -41
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/privacy-policy"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/tracking-unique-visitors"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 48,
+        "p2_impressions": 2,
+        "imp_diff": 46,
+        "imp_pct": 2300,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 25.9,
+        "p2_position": 5.5,
+        "position_diff": -20.4
+      },
+      {
+        "key": [
+          "https://fithub.falakgala.dev/"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 27,
+        "p2_impressions": 18,
+        "imp_diff": 9,
+        "imp_pct": 50,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 17.6,
+        "p2_position": 28.5,
+        "position_diff": 10.9
+      },
+      {
+        "key": [
+          "https://www.falakgala.dev/writing"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 7,
+        "imp_diff": -7,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 5.4,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/docs/inbox-conversations"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 75,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/whatsapp-setup-guide-part-1#whats-the-big-deal-with-the-cloud-api"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/docs/integrations-channels"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 67,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/stats"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 5,
+        "p2_impressions": 1,
+        "imp_diff": 4,
+        "imp_pct": 400,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7.6,
+        "p2_position": 9,
+        "position_diff": 1.4
+      },
+      {
+        "key": [
+          "https://luscious.falakgala.dev/"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 5,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://glyph.falakgala.dev/"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 41,
+        "p2_impressions": 6,
+        "imp_diff": 35,
+        "imp_pct": 583.3,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7.3,
+        "p2_position": 5,
+        "position_diff": -2.3
+      },
+      {
+        "key": [
+          "https://falakgala.dev/blog"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 5,
+        "imp_diff": -5,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 7.6,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://www.falakgala.dev/about"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 2,
+        "imp_diff": -2,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 7.5,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://www.falakgala.dev/writing/whatsapp-setup-guide-part-2"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 7,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/contact"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 11,
+        "imp_diff": -10,
+        "imp_pct": -90.9,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7,
+        "p2_position": 7.7,
+        "position_diff": 0.7
+      },
+      {
+        "key": [
+          "https://www.falakgala.dev/stats"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 8,
+        "imp_diff": -8,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 5.5,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://www.falakgala.dev/writing/whatsapp-setup-guide-part-1"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 14,
+        "imp_diff": -14,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 6.2,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 19,
+        "p2_impressions": 1,
+        "imp_diff": 18,
+        "imp_pct": 1800,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 16.7,
+        "p2_position": 4,
+        "position_diff": -12.7
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/underrated-mac-utilities-that-fix-macos-defaults"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 51,
+        "p2_impressions": 0,
+        "imp_diff": 51,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 12.3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/whatsapp-setup-guide-part-1#prerequisites"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://codetoimg.falakgala.dev/"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 8,
+        "imp_diff": -8,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 6.8,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://waitlyze.falakgala.dev/"
+        ],
+        "status": "both",
+        "p1_clicks": 1,
+        "p2_clicks": 1,
+        "click_diff": 0,
+        "click_pct": 0,
+        "p1_impressions": 12,
+        "p2_impressions": 11,
+        "imp_diff": 1,
+        "imp_pct": 9.1,
+        "p1_ctr": 0.0833,
+        "p2_ctr": 0.0909,
+        "ctr_diff": -0.0076,
+        "p1_position": 10.3,
+        "p2_position": 3.4,
+        "position_diff": -7
+      },
+      {
+        "key": [
+          "https://dms.falakgala.dev/"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 13,
+        "p2_impressions": 8,
+        "imp_diff": 5,
+        "imp_pct": 62.5,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 16.1,
+        "p2_position": 7.8,
+        "position_diff": -8.3
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/support"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/projects"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 7,
+        "p2_impressions": 14,
+        "imp_diff": -7,
+        "imp_pct": -50,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9.9,
+        "p2_position": 7.7,
+        "position_diff": -2.1
+      },
+      {
+        "key": [
+          "https://falakgala.dev/about"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 11,
+        "p2_impressions": 15,
+        "imp_diff": -4,
+        "imp_pct": -26.7,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6.5,
+        "p2_position": 4.8,
+        "position_diff": -1.7
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/docs/troubleshooting"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 2,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/zero-build-deployments-with-dokploy"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 18,
+        "p2_impressions": 37,
+        "imp_diff": -19,
+        "imp_pct": -51.4,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 14.5,
+        "p2_position": 6.6,
+        "position_diff": -7.9
+      },
+      {
+        "key": [
+          "https://glyph.falakgala.dev/changelog/"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/resume.pdf"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 5,
+        "imp_diff": -5,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 6.4,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/llms-full.txt"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/site-map"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/docs"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 36,
+        "p2_impressions": 0,
+        "imp_diff": 36,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 13.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "https://falakgala.dev/"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 24,
+        "p2_impressions": 27,
+        "imp_diff": -3,
+        "imp_pct": -11.1,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9.1,
+        "p2_position": 2.3,
+        "position_diff": -6.9
+      },
+      {
+        "key": [
+          "https://falakgala.dev/writing/how-i-built-nextjs-blog"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 6,
+        "imp_diff": -5,
+        "imp_pct": -83.3,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6,
+        "p2_position": 4.8,
+        "position_diff": -1.2
+      },
+      {
+        "key": [
+          "https://cogni.falakgala.dev/docs/getting-started"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 8,
+        "p2_impressions": 0,
+        "imp_diff": 8,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 22.6,
+        "p2_position": null,
+        "position_diff": null
+      }
+    ]
+  },
+  "query": {
+    "site_url": "sc-domain:falakgala.dev",
+    "search_type": "web",
+    "scope": "overall",
+    "filter_lists": [],
+    "period1": {
+      "start": "2026-11-22",
+      "end": "2026-12-19",
+      "rows_capped": false,
+      "freshness": {
+        "data_state": "all",
+        "settled_through": "2026-12-19",
+        "window_includes_unsettled_days": false
+      }
+    },
+    "period2": {
+      "start": "2026-10-25",
+      "end": "2026-11-21",
+      "rows_capped": false,
+      "freshness": {
+        "data_state": "all",
+        "settled_through": "2026-12-19",
+        "window_includes_unsettled_days": false
+      }
+    },
+    "warnings": [],
+    "dimensions": [
+      "query"
+    ],
+    "total_items": 136,
+    "beyond_row_limit_items": 0,
+    "showing": 136,
+    "comparison": [
+      {
+        "key": [
+          "desengs"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 1,
+        "click_diff": -1,
+        "click_pct": -100,
+        "p1_impressions": 0,
+        "p2_impressions": 2,
+        "imp_diff": -2,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0.5,
+        "ctr_diff": -0.5,
+        "p1_position": null,
+        "p2_position": 22,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "site:falakgala.dev"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 1,
+        "click_diff": -1,
+        "click_pct": -100,
+        "p1_impressions": 0,
+        "p2_impressions": 4,
+        "imp_diff": -4,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0.25,
+        "ctr_diff": -0.25,
+        "p1_position": null,
+        "p2_position": 1,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncing obsidian across devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can obsidian sync across devices for free"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 4,
+        "p2_impressions": 1,
+        "imp_diff": 3,
+        "imp_pct": 300,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5,
+        "p2_position": 8,
+        "position_diff": 3
+      },
+      {
+        "key": [
+          "how to share obsidian notes between devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 1,
+        "imp_diff": 0,
+        "imp_pct": 0,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": 11,
+        "position_diff": 1
+      },
+      {
+        "key": [
+          "obsidian sync free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 12,
+        "p2_impressions": 0,
+        "imp_diff": 12,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 22.9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync notes"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 18,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "brew install --cask kamillobinski/thock/thock"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 31,
+        "p2_impressions": 0,
+        "imp_diff": 31,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync local"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian free sync options"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 2,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncing obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 4,
+        "p2_impressions": 0,
+        "imp_diff": 4,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 43.2,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "does obsidian notes sync across devices"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 10,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "aldente not working"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian + syncthing"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 10,
+        "p2_impressions": 0,
+        "imp_diff": 10,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "cogni.ai"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 88,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "cognibuild"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 71,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian local sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can obsidian be synced across devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 11,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can you sync obsidian across devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 0,
+        "imp_diff": 3,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10.3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "sync obsidian across devices free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "caffeinate raycast"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 7,
+        "p2_impressions": 0,
+        "imp_diff": 7,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian android sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "\u0646\u0639\u0645"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "glyph markdown"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 14,
+        "p2_impressions": 0,
+        "imp_diff": 14,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5.4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "i can never tell which mac app actually fits the way i work, since app store results all blur together. what's everyone using these days to find well-made apps by workflow?"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "raycast coffee"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to sync obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 39,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "portfolio-pink-pi-20.vercel.app"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 91,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian app sync free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 43,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "fithub365.in"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 76,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing obsidian setup"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 26.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "sync obsidian between devices"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 9,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to use syncthing with obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 0,
+        "imp_diff": 3,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1.7,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "brew jetbrains mono"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to use obsidian on multiple devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 1,
+        "imp_diff": 0,
+        "imp_pct": 0,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": 9,
+        "position_diff": -1
+      },
+      {
+        "key": [
+          "can i use obsidian on multiple devices for free"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 1,
+        "imp_diff": 2,
+        "imp_pct": 200,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9.3,
+        "p2_position": 8,
+        "position_diff": -1.3
+      },
+      {
+        "key": [
+          "obsidian and syncthing"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 13,
+        "p2_impressions": 1,
+        "imp_diff": 12,
+        "imp_pct": 1200,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4.6,
+        "p2_position": 2,
+        "position_diff": -2.6
+      },
+      {
+        "key": [
+          "ai dms"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 34,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "cognizo integrations"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 67,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing obsidian ios"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "caffeinate dis"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 0,
+        "imp_diff": 3,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian notes sync between devices"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 4,
+        "imp_diff": -4,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 10,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "ogpedia"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 5,
+        "p2_impressions": 6,
+        "imp_diff": -1,
+        "imp_pct": -16.7,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8,
+        "p2_position": 8.3,
+        "position_diff": 0.3
+      },
+      {
+        "key": [
+          "does obsidian sync across devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 30.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to sync obsidian across devices for free"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 1,
+        "imp_diff": 0,
+        "imp_pct": 0,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8,
+        "p2_position": 8,
+        "position_diff": 0
+      },
+      {
+        "key": [
+          "email with domain name free"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 100,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "im using windows"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 13,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "raycast keep mac awake"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 6,
+        "p2_impressions": 0,
+        "imp_diff": 6,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8.2,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "best way to sync obsidian across devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 1,
+        "imp_diff": 0,
+        "imp_pct": 0,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": 9,
+        "position_diff": 8
+      },
+      {
+        "key": [
+          "cogni"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 6,
+        "p2_impressions": 0,
+        "imp_diff": 6,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 41.3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian android google drive sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 12,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing + obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 5,
+        "p2_impressions": 0,
+        "imp_diff": 5,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5.6,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "best way to sync obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "chromederivative"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "meta whatsapp cloud api webhooks documentation"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "does obsidian sync between devices"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 11,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian syncthing android"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 2,
+        "imp_diff": -1,
+        "imp_pct": -50,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": 10,
+        "position_diff": 0
+      },
+      {
+        "key": [
+          "ways to sync obsidian for free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 18,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian peer to peer sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 36,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "raycast amphetamine"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "fithub gym"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 62,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how can i sync obsidian for free"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 1,
+        "imp_diff": 1,
+        "imp_pct": 100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 19.5,
+        "p2_position": 10,
+        "position_diff": -9.5
+      },
+      {
+        "key": [
+          "raycast caffeinate"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 13,
+        "p2_impressions": 0,
+        "imp_diff": 13,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7.8,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to obsidian sync for free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing and obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 8,
+        "p2_impressions": 0,
+        "imp_diff": 8,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "synkk obsidian everywhere"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to link obsidian notes across devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 2,
+        "imp_diff": -1,
+        "imp_pct": -50,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 20,
+        "p2_position": 6,
+        "position_diff": -14
+      },
+      {
+        "key": [
+          "syncthing ios obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 11.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "best way to sync obsidian for free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "what is obsidian sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 46,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 18,
+        "p2_impressions": 0,
+        "imp_diff": 18,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 29.9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 1,
+        "imp_diff": 0,
+        "imp_pct": 0,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": 8,
+        "position_diff": 4
+      },
+      {
+        "key": [
+          "is syncthing safe?"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 9,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "sync obsidian free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian how to sync across devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 4,
+        "p2_impressions": 2,
+        "imp_diff": 2,
+        "imp_pct": 100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 11.8,
+        "p2_position": 9.5,
+        "position_diff": -2.2
+      },
+      {
+        "key": [
+          "how to sync obsidian without paying"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian synv"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "woodpecker ci vs github actions"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 3.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian notes sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "raycast caffinate"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync for free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 2,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "best terminal font for claude code"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 64,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can obsidian notes be shared across devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 0,
+        "imp_diff": 3,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 64.7,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "where do i get these"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how does obsidian sync work"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 0,
+        "imp_diff": 3,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 47.3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "build macos app with ai"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 50,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "ghostty"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "ai powered dms"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 19.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian across devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing with obsidian"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 6,
+        "p2_impressions": 1,
+        "imp_diff": 5,
+        "imp_pct": 500,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4.2,
+        "p2_position": 9,
+        "position_diff": 4.8
+      },
+      {
+        "key": [
+          "how to get obsidian to sync across devices"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 11,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "fithubllc.com"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 60,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "whatsapp cloud api setup"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 1,
+        "imp_diff": 0,
+        "imp_pct": 0,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 1,
+        "p2_position": 51,
+        "position_diff": 50
+      },
+      {
+        "key": [
+          "how to sync your obsidian vault across multiple devices for free"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 1,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to sync obsidian across devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 1,
+        "imp_diff": 2,
+        "imp_pct": 200,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 17.7,
+        "p2_position": 11,
+        "position_diff": -6.7
+      },
+      {
+        "key": [
+          "fithub"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 5,
+        "p2_impressions": 6,
+        "imp_diff": -1,
+        "imp_pct": -16.7,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 50.6,
+        "p2_position": 38.7,
+        "position_diff": -11.9
+      },
+      {
+        "key": [
+          "obsidian syncthing setup"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian syncthing"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 123,
+        "p2_impressions": 24,
+        "imp_diff": 99,
+        "imp_pct": 412.5,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5.7,
+        "p2_position": 6.7,
+        "position_diff": 1
+      },
+      {
+        "key": [
+          "how to sync obsidian for free"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 6,
+        "p2_impressions": 1,
+        "imp_diff": 5,
+        "imp_pct": 500,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 21.3,
+        "p2_position": 9,
+        "position_diff": -12.3
+      },
+      {
+        "key": [
+          "cogni guide"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "kogni"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "best mac voice automation app for software developers who live in the terminal"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 0,
+        "imp_diff": 3,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9.3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing for obsidian"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 7,
+        "p2_impressions": 4,
+        "imp_diff": 3,
+        "imp_pct": 75,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 6.4,
+        "p2_position": 5,
+        "position_diff": -1.4
+      },
+      {
+        "key": [
+          "is obsidian sync free"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian with syncthing"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 7,
+        "p2_impressions": 1,
+        "imp_diff": 6,
+        "imp_pct": 600,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 5.7,
+        "p2_position": 3,
+        "position_diff": -2.7
+      },
+      {
+        "key": [
+          "cogni agent"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 20,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "geohot terminal"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 26,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "sync obsidian"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 4,
+        "p2_impressions": 0,
+        "imp_diff": 4,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 47,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can obsidian sync across devices"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 10,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can i sync obsidian across devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 30,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync subscription"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync linux"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 28,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "ai-powered dms"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 34.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to set up obsidian sync"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 49.5,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "app to keep mac awake for ai agents overnight"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 24,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "whatsapp cloud api"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 10,
+        "p2_impressions": 2,
+        "imp_diff": 8,
+        "imp_pct": 400,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 47.3,
+        "p2_position": 44,
+        "position_diff": -3.3
+      },
+      {
+        "key": [
+          "obsidian syncthing plugin"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync between devices"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 2,
+        "imp_diff": -2,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 10.5,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can you sync obsidian across devices for free"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 1,
+        "imp_diff": 2,
+        "imp_pct": 200,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7.3,
+        "p2_position": 10,
+        "position_diff": 2.7
+      },
+      {
+        "key": [
+          "powerlevel10k alternative"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 2,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian on multiple devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 1,
+        "imp_diff": 2,
+        "imp_pct": 200,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9.7,
+        "p2_position": 10,
+        "position_diff": 0.3
+      },
+      {
+        "key": [
+          "oh-my-zsh autocomplete"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "vps for dokploy"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 9,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian syncthing ios"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 3,
+        "p2_impressions": 0,
+        "imp_diff": 3,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8.7,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing android"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 3,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "how to sync obsidian between devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 1,
+        "imp_diff": 1,
+        "imp_pct": 100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": 9,
+        "position_diff": -1
+      },
+      {
+        "key": [
+          "syncthing obsidian android"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 11,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian sync thing"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "whatsapp sdk"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 71,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "syncthing obsidian"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 187,
+        "p2_impressions": 32,
+        "imp_diff": 155,
+        "imp_pct": 484.4,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 7.7,
+        "p2_position": 6.4,
+        "position_diff": -1.3
+      },
+      {
+        "key": [
+          "keep ai coding agents running overnight on macbook"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 43,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "amphetamine raycast"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 0,
+        "imp_diff": 2,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 4,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "can you access obsidian on multiple devices"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 11,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "sync obsidian across devices"
+        ],
+        "status": "both",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 2,
+        "p2_impressions": 1,
+        "imp_diff": 1,
+        "imp_pct": 100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 8,
+        "p2_position": 1,
+        "position_diff": -7
+      },
+      {
+        "key": [
+          "dms ai"
+        ],
+        "status": "new",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 1,
+        "p2_impressions": 0,
+        "imp_diff": 1,
+        "imp_pct": null,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": 10,
+        "p2_position": null,
+        "position_diff": null
+      },
+      {
+        "key": [
+          "obsidian conflicting file sync service detected"
+        ],
+        "status": "lost",
+        "p1_clicks": 0,
+        "p2_clicks": 0,
+        "click_diff": 0,
+        "click_pct": null,
+        "p1_impressions": 0,
+        "p2_impressions": 1,
+        "imp_diff": -1,
+        "imp_pct": -100,
+        "p1_ctr": 0,
+        "p2_ctr": 0,
+        "ctr_diff": 0,
+        "p1_position": null,
+        "p2_position": 11,
+        "position_diff": null
+      }
+    ]
+  },
+  "bing": {
+    "GetFeeds": {
+      "d": [
+        {
+          "__type": "Feed:#Microsoft.Bing.Webmaster.Api",
+          "Compressed": false,
+          "FileSize": 0,
+          "LastCrawled": "/Date(1797596636000)/",
+          "Status": "Success",
+          "Submitted": "/Date(1795759771795)/",
+          "Type": "Sitemap",
+          "Url": "https://falakgala.dev/sitemap.xml",
+          "UrlCount": 22
+        },
+        {
+          "__type": "Feed:#Microsoft.Bing.Webmaster.Api",
+          "Compressed": false,
+          "FileSize": 0,
+          "LastCrawled": "/Date(1797664683000)/",
+          "Status": "Success",
+          "Submitted": "/Date(-11644473600000)/",
+          "Type": "Sitemap",
+          "Url": "https://glyph.falakgala.dev/sitemap.xml",
+          "UrlCount": 2
+        }
+      ]
+    },
+    "GetCrawlStats": {
+      "d": [
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 7,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 9,
+          "CrawlErrors": 1,
+          "Date": "/Date(1795564800000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 7,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 26,
+          "CrawlErrors": 3,
+          "Date": "/Date(1795651200000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 6,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 7,
+          "CrawlErrors": 2,
+          "Date": "/Date(1795737600000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 6,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 47,
+          "CrawlErrors": 1,
+          "Date": "/Date(1795824000000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 6,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 15,
+          "CrawlErrors": 3,
+          "Date": "/Date(1795910400000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 6,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 24,
+          "CrawlErrors": 2,
+          "Date": "/Date(1795996800000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 5,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 2,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 41,
+          "CrawlErrors": 3,
+          "Date": "/Date(1796083200000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 5,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 19,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 2,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 17,
+          "CrawlErrors": 4,
+          "Date": "/Date(1796169600000)/",
+          "DnsFailures": 0,
+          "InIndex": 16,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 5,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 21,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 4,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 25,
+          "CrawlErrors": 8,
+          "Date": "/Date(1796256000000)/",
+          "DnsFailures": 0,
+          "InIndex": 18,
+          "InLinks": 1
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 5,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 25,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 4,
+          "CrawlErrors": 1,
+          "Date": "/Date(1796428800000)/",
+          "DnsFailures": 0,
+          "InIndex": 22,
+          "InLinks": 4
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 26,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 11,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 21,
+          "CrawlErrors": 11,
+          "Date": "/Date(1796515200000)/",
+          "DnsFailures": 0,
+          "InIndex": 22,
+          "InLinks": 4
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 28,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 14,
+          "CrawlErrors": 0,
+          "Date": "/Date(1796601600000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 35
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 28,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 79,
+          "CrawlErrors": 3,
+          "Date": "/Date(1796688000000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 44
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 29,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 2,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 23,
+          "CrawlErrors": 4,
+          "Date": "/Date(1796774400000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 44
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 29,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 20,
+          "CrawlErrors": 0,
+          "Date": "/Date(1796860800000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 48
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 31,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 23,
+          "CrawlErrors": 3,
+          "Date": "/Date(1796947200000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 48
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 32,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 13,
+          "CrawlErrors": 2,
+          "Date": "/Date(1797033600000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 52
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 32,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 22,
+          "CrawlErrors": 2,
+          "Date": "/Date(1797120000000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 57
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 35,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 21,
+          "CrawlErrors": 0,
+          "Date": "/Date(1797206400000)/",
+          "DnsFailures": 0,
+          "InIndex": 24,
+          "InLinks": 58
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 37,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 17,
+          "CrawlErrors": 1,
+          "Date": "/Date(1797292800000)/",
+          "DnsFailures": 0,
+          "InIndex": 25,
+          "InLinks": 64
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 38,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 33,
+          "CrawlErrors": 0,
+          "Date": "/Date(1797379200000)/",
+          "DnsFailures": 0,
+          "InIndex": 25,
+          "InLinks": 64
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 38,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 26,
+          "CrawlErrors": 0,
+          "Date": "/Date(1797465600000)/",
+          "DnsFailures": 0,
+          "InIndex": 25,
+          "InLinks": 66
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 39,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 21,
+          "CrawlErrors": 0,
+          "Date": "/Date(1797552000000)/",
+          "DnsFailures": 0,
+          "InIndex": 25,
+          "InLinks": 68
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 41,
+          "Code301": 0,
+          "Code302": 0,
+          "Code4xx": 0,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 36,
+          "CrawlErrors": 0,
+          "Date": "/Date(1797638400000)/",
+          "DnsFailures": 0,
+          "InIndex": 25,
+          "InLinks": 72
+        },
+        {
+          "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+          "AllOtherCodes": 4,
+          "BlockedByRobotsTxt": 0,
+          "Code2xx": 41,
+          "Code301": 1,
+          "Code302": 0,
+          "Code4xx": 1,
+          "Code5xx": 0,
+          "ConnectionTimeout": 0,
+          "ContainsMalware": 0,
+          "CrawledPages": 73,
+          "CrawlErrors": 1,
+          "Date": "/Date(1797724800000)/",
+          "DnsFailures": 0,
+          "InIndex": 25,
+          "InLinks": 76
+        }
+      ]
+    },
+    "GetCrawlIssues": {
+      "d": []
+    },
+    "GetQueryStats": {
+      "d": []
+    },
+    "GetPageStats": {
+      "d": []
+    },
+    "GetRankAndTrafficStats": {
+      "d": [
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795392000000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795478400000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795564800000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795651200000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795737600000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795824000000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795910400000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1795996800000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796083200000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796169600000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796256000000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796342400000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796428800000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796515200000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796601600000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796688000000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796774400000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796860800000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1796947200000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797033600000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797120000000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797206400000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797292800000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797379200000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797465600000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797552000000)/",
+          "Impressions": 0
+        },
+        {
+          "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+          "Clicks": 0,
+          "Date": "/Date(1797638400000)/",
+          "Impressions": 0
+        }
+      ]
+    },
+    "GetUrlInfo": {
+      "d": {
+        "__type": "UrlInfo:#Microsoft.Bing.Webmaster.Api",
+        "AnchorCount": 53,
+        "DiscoveryDate": "/Date(1752476400000)/",
+        "DocumentSize": 85480,
+        "HttpStatus": 0,
+        "IsPage": true,
+        "LastCrawledDate": "/Date(1797602122000)/",
+        "TotalChildUrlCount": 0,
+        "Url": "https://falakgala.dev/"
+      }
+    }
+  },
+  "bing-urls": {
+    "/writing/sync-obsidian-notes-with-syncthing": {
+      "d": {
+        "__type": "UrlInfo:#Microsoft.Bing.Webmaster.Api",
+        "AnchorCount": 4,
+        "DiscoveryDate": "/Date(1794816000000)/",
+        "DocumentSize": 178696,
+        "HttpStatus": 0,
+        "IsPage": true,
+        "LastCrawledDate": "/Date(1796625867000)/",
+        "TotalChildUrlCount": 0,
+        "Url": "https://falakgala.dev/writing/sync-obsidian-notes-with-syncthing"
+      }
+    },
+    "/writing/keep-your-mac-awake-while-ai-agents-code": {
+      "d": {
+        "__type": "UrlInfo:#Microsoft.Bing.Webmaster.Api",
+        "AnchorCount": 5,
+        "DiscoveryDate": "/Date(1796112000000)/",
+        "DocumentSize": 122957,
+        "HttpStatus": 0,
+        "IsPage": true,
+        "LastCrawledDate": "/Date(1797602301000)/",
+        "TotalChildUrlCount": 0,
+        "Url": "https://falakgala.dev/writing/keep-your-mac-awake-while-ai-agents-code"
+      }
+    },
+    "/writing/reclaim-mac-storage-and-battery-mole-aldente": {
+      "d": {
+        "__type": "UrlInfo:#Microsoft.Bing.Webmaster.Api",
+        "AnchorCount": 5,
+        "DiscoveryDate": "/Date(1796457600000)/",
+        "DocumentSize": 119943,
+        "HttpStatus": 0,
+        "IsPage": true,
+        "LastCrawledDate": "/Date(1797442264000)/",
+        "TotalChildUrlCount": 0,
+        "Url": "https://falakgala.dev/writing/reclaim-mac-storage-and-battery-mole-aldente"
+      }
+    }
+  },
+  "live": [
+    {
+      "url": "https://falakgala.dev/",
+      "status": "200",
+      "title": [
+        "Falak Gala \u2014 Software, AI &amp; Next.js Product Engineer"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "Hey I&#x27;m Falak"
+      ],
+      "links": 35
+    },
+    {
+      "url": "https://falakgala.dev/about",
+      "status": "200",
+      "title": [
+        "About Me | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/about\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "about"
+      ],
+      "links": 18
+    },
+    {
+      "url": "https://falakgala.dev/writing",
+      "status": "200",
+      "title": [
+        "Engineering Writing: AI, Next.js &amp; Infrastructure | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "writing"
+      ],
+      "links": 30
+    },
+    {
+      "url": "https://falakgala.dev/bookmarks",
+      "status": "200",
+      "title": [
+        "Bookmarks | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/bookmarks\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "bookmarks"
+      ],
+      "links": 16
+    },
+    {
+      "url": "https://falakgala.dev/stats",
+      "status": "200",
+      "title": [
+        "Stats | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/stats\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "stats"
+      ],
+      "links": 28
+    },
+    {
+      "url": "https://falakgala.dev/projects",
+      "status": "200",
+      "title": [
+        "AI, SaaS &amp; Developer Projects | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/projects\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "projects"
+      ],
+      "links": 37
+    },
+    {
+      "url": "https://falakgala.dev/contact",
+      "status": "200",
+      "title": [
+        "Contact | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/contact\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "contact"
+      ],
+      "links": 19
+    },
+    {
+      "url": "https://falakgala.dev/site-map",
+      "status": "200",
+      "title": [
+        "Site map | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/site-map\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "site map"
+      ],
+      "links": 41
+    },
+    {
+      "url": "https://falakgala.dev/writing/every-developer-should-set-up-their-terminal-like-this",
+      "status": "200",
+      "title": [
+        "Every Developer Should Set Up Their Terminal Like This | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/every-developer-should-set-up-their-terminal-like-this\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "Every Developer Should Set Up Their Terminal Like This"
+      ],
+      "links": 34
+    },
+    {
+      "url": "https://falakgala.dev/writing/sync-obsidian-notes-with-syncthing",
+      "status": "200",
+      "title": [
+        "Obsidian + Syncthing: Free Sync Setup Across Devices | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/sync-obsidian-notes-with-syncthing\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "Obsidian + Syncthing: Free Sync Setup Across Devices"
+      ],
+      "links": 50
+    },
+    {
+      "url": "https://falakgala.dev/writing/reclaim-mac-storage-and-battery-mole-aldente",
+      "status": "200",
+      "title": [
+        "Your Mac Is Losing Gigabytes to AI Worktrees (Clean Storage and Protect Battery With Mole + AlDente) | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/reclaim-mac-storage-and-battery-mole-aldente\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "Your Mac Is Losing Gigabytes to AI Worktrees (Clean Storage and Protect Battery With Mole + AlDente)"
+      ],
+      "links": 32
+    },
+    {
+      "url": "https://falakgala.dev/writing/keep-your-mac-awake-while-ai-agents-code",
+      "status": "200",
+      "title": [
+        "How to Keep Your Mac Awake for AI Agents on macOS | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/keep-your-mac-awake-while-ai-agents-code\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "How to Keep Your Mac Awake for AI Agents on macOS"
+      ],
+      "links": 37
+    },
+    {
+      "url": "https://falakgala.dev/writing/underrated-mac-utilities-that-fix-macos-defaults",
+      "status": "200",
+      "title": [
+        "8 Underrated Mac Utilities That Quietly Fix Apple&#x27;s Weirdest Defaults | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/underrated-mac-utilities-that-fix-macos-defaults\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "8 Underrated Mac Utilities That Quietly Fix Apple&#x27;s Weirdest Defaults"
+      ],
+      "links": 40
+    },
+    {
+      "url": "https://falakgala.dev/writing/mac-apps-for-developers-and-ai-workflows",
+      "status": "200",
+      "title": [
+        "8 Mac Apps That Make Your Dev and AI Workflow Feel Twice as Fast | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/mac-apps-for-developers-and-ai-workflows\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "8 Mac Apps That Make Your Dev and AI Workflow Feel Twice as Fast"
+      ],
+      "links": 41
+    },
+    {
+      "url": "https://falakgala.dev/writing/stop-paying-for-github-actions-self-host-woodpecker-ci",
+      "status": "200",
+      "title": [
+        "Stop Overpaying for GitHub Actions: Self-Host Your CI With Woodpecker | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/stop-paying-for-github-actions-self-host-woodpecker-ci\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "Stop Overpaying for GitHub Actions: Self-Host Your CI With Woodpecker"
+      ],
+      "links": 34
+    },
+    {
+      "url": "https://falakgala.dev/writing/production-graph-rag-22000-multilingual-pdfs",
+      "status": "200",
+      "title": [
+        "Building a Production Graph RAG System for 22,000 Multilingual PDFs | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/production-graph-rag-22000-multilingual-pdfs\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "Building a Production Graph RAG System for 22,000 Multilingual PDFs"
+      ],
+      "links": 44
+    },
+    {
+      "url": "https://falakgala.dev/writing/zero-build-deployments-with-dokploy",
+      "status": "200",
+      "title": [
+        "How I Deploy Next.js + FastAPI on a VPS With Dokploy | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/zero-build-deployments-with-dokploy\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "How I Deploy Next.js + FastAPI on a VPS With Dokploy"
+      ],
+      "links": 45
+    },
+    {
+      "url": "https://falakgala.dev/writing/free-custom-email-domain",
+      "status": "200",
+      "title": [
+        "How to Get a Free Custom Email for Your Domain (hi@yourdomain.com) | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/free-custom-email-domain\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "How to Get a Free Custom Email for Your Domain (hi@yourdomain.com)"
+      ],
+      "links": 44
+    },
+    {
+      "url": "https://falakgala.dev/writing/whatsapp-setup-guide-part-2",
+      "status": "200",
+      "title": [
+        "WhatsApp Cloud API Integration with Next.js - Part 2: Implementation | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/whatsapp-setup-guide-part-2\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "WhatsApp Cloud API Integration with Next.js - Part 2: Implementation"
+      ],
+      "links": 53
+    },
+    {
+      "url": "https://falakgala.dev/writing/whatsapp-setup-guide-part-1",
+      "status": "200",
+      "title": [
+        "WhatsApp Cloud API Integration with Next.js - Part 1: Setup &amp; Configuration | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/whatsapp-setup-guide-part-1\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "WhatsApp Cloud API Integration with Next.js - Part 1: Setup &amp; Configuration"
+      ],
+      "links": 64
+    },
+    {
+      "url": "https://falakgala.dev/writing/how-i-built-nextjs-blog",
+      "status": "200",
+      "title": [
+        "How I Built My Portfolio Blog with Next.js and Fumadocs | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/how-i-built-nextjs-blog\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "How I Built My Portfolio Blog with Next.js and Fumadocs"
+      ],
+      "links": 33
+    },
+    {
+      "url": "https://falakgala.dev/writing/tracking-unique-visitors",
+      "status": "200",
+      "title": [
+        "Building a Unique Visitors Counter with Upstash Redis and Next.js Server Actions | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/writing/tracking-unique-visitors\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "Building a Unique Visitors Counter with Upstash Redis and Next.js Server Actions"
+      ],
+      "links": 32
+    },
+    {
+      "url": "https://falakgala.dev/site-map",
+      "status": "200",
+      "title": [
+        "Site map | Falak Gala"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://falakgala.dev/site-map\"/>"
+      ],
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow\"/>"
+      ],
+      "h1": [
+        "site map"
+      ],
+      "links": 41
+    }
+  ],
+  "inspection": [
+    {
+      "site_url": "sc-domain:falakgala.dev",
+      "count": 10,
+      "results": [
+        {
+          "url": "https://falakgala.dev/",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-16",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/about",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-15",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-18",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/bookmarks",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-15",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/stats",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/projects",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-16",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/contact",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-16",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/site-map",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/every-developer-should-set-up-their-terminal-like-this",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-18",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/sync-obsidian-notes-with-syncthing",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        }
+      ]
+    },
+    {
+      "site_url": "sc-domain:falakgala.dev",
+      "count": 10,
+      "results": [
+        {
+          "url": "https://falakgala.dev/writing/reclaim-mac-storage-and-battery-mole-aldente",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-17",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/keep-your-mac-awake-while-ai-agents-code",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-18",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/underrated-mac-utilities-that-fix-macos-defaults",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-17",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/mac-apps-for-developers-and-ai-workflows",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/stop-paying-for-github-actions-self-host-woodpecker-ci",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/production-graph-rag-22000-multilingual-pdfs",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-11-22",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/zero-build-deployments-with-dokploy",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-11-26",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/free-custom-email-domain",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-10-18",
+          "rich_results": null
+        },
+        {
+          "url": "https://falakgala.dev/writing/whatsapp-setup-guide-part-2",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/whatsapp-setup-guide-part-1",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        }
+      ]
+    },
+    {
+      "site_url": "sc-domain:falakgala.dev",
+      "count": 2,
+      "results": [
+        {
+          "url": "https://falakgala.dev/writing/how-i-built-nextjs-blog",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        },
+        {
+          "url": "https://falakgala.dev/writing/tracking-unique-visitors",
+          "index_verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "last_crawled": "2026-12-19",
+          "rich_results": {
+            "verdict": "PASS",
+            "detected_types": [
+              "Breadcrumbs",
+              ""
+            ],
+            "issues": []
+          }
+        }
+      ]
+    }
+  ]
+}

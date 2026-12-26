@@ -85,13 +85,6 @@ jobs:
                   "must_contain": "Cairn",
               },
               {
-                  "project": "Cairn (falakgala.dev)",
-                  "repo": "FALAK097/cairn-crm",
-                  "url": "https://cairn.falakgala.dev",
-                  "expected_status": [200],
-                  "must_contain": "Cairn",
-              },
-              {
                   "project": "Cogni",
                   "repo": "FALAK097/cogni",
                   "url": "https://cogni.falakgala.dev",

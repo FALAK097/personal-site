@@ -50,6 +50,62 @@ jobs:
                   "must_contain": "Cloudflare Web Analytics",
               },
               {
+                  "project": "Waitlyze (Root)",
+                  "repo": "FALAK097/waitlyze",
+                  "url": "https://waitlyze.com",
+                  "expected_status": [200],
+                  "must_contain": "Waitlyze",
+              },
+              {
+                  "project": "Waitlyze (WWW)",
+                  "repo": "FALAK097/waitlyze",
+                  "url": "https://www.waitlyze.com",
+                  "expected_status": [200],
+                  "must_contain": "Waitlyze",
+              },
+              {
+                  "project": "Morrowood Studio (Root)",
+                  "repo": "FALAK097/morrowood-studio",
+                  "url": "https://morrowoodstudio.dev",
+                  "expected_status": [200],
+                  "must_contain": "Morrowood Studio",
+              },
+              {
+                  "project": "Morrowood Studio (WWW)",
+                  "repo": "FALAK097/morrowood-studio",
+                  "url": "https://www.morrowoodstudio.dev",
+                  "expected_status": [200],
+                  "must_contain": "Morrowood Studio",
+              },
+              {
+                  "project": "Cairn",
+                  "repo": "FALAK097/cairn-crm",
+                  "url": "https://cairn.morrowoodstudio.dev",
+                  "expected_status": [200],
+                  "must_contain": "Cairn",
+              },
+              {
+                  "project": "Cairn (falakgala.dev)",
+                  "repo": "FALAK097/cairn-crm",
+                  "url": "https://cairn.falakgala.dev",
+                  "expected_status": [200],
+                  "must_contain": "Cairn",
+              },
+              {
+                  "project": "Cogni",
+                  "repo": "FALAK097/cogni",
+                  "url": "https://cogni.falakgala.dev",
+                  "expected_status": [200],
+                  "must_contain": "cogni",
+              },
+              {
+                  "project": "DMS",
+                  "repo": "FALAK097/dms",
+                  "url": "https://dms.falakgala.dev",
+                  "expected_status": [200],
+                  "must_contain": "DMS",
+              },
+              {
                   "project": "Glyph Web",
                   "repo": "FALAK097/glyph",
                   "url": "https://glyph.falakgala.dev",
@@ -77,14 +133,7 @@ jobs:
                   "expected_status": [200],
                   "must_contain": "<html",
               },
-              {
-                  "project": "Bootstrap Host",
-                  "repo": "FALAK097/bootstrap-host",
-                  "url": "https://bootstrap.falakgala.dev/bootstrap.sh",
-                  "expected_status": [200],
-                  "must_contain": "#!/usr/bin/env bash",
-              },
-            ]
+          ]
 
           def check_endpoint(item):
               for attempt in range(3):

@@ -47,6 +47,44 @@ export const projects = [
     imageUrl: "/projects/waitlyze.png",
   },
   {
+    id: "cogni",
+    title: "Cogni",
+    description:
+      "AI support desk for local businesses combining a website-trained AI assistant (Spark), shared team inbox, knowledge base, lead CRM, and booking workflows.",
+    tags: [
+      "TypeScript",
+      "React.js",
+      "Tailwind",
+      "Cloudflare",
+      "Drizzle",
+      "BetterAuth",
+      "OpenAI",
+      "Resend",
+      "TanStack Start",
+    ],
+    deployedUrl: "https://cogni.morrowoodstudio.dev",
+    githubUrl: "https://github.com/FALAK097/cogni",
+    imageUrl: "/projects/cogni.png",
+  },
+  {
+    id: "pinloom",
+    title: "Pinloom",
+    description:
+      "Open-source visual website feedback tool for studios. Clients pin notes on live sites with no login and hand fix packets to Slack, email, or AI agents via MCP.",
+    tags: [
+      "TypeScript",
+      "React.js",
+      "Tailwind",
+      "Cloudflare",
+      "TanStack Start",
+      "Vite",
+      "MCP",
+    ],
+    deployedUrl: "https://pinloom.morrowoodstudio.dev",
+    githubUrl: "https://github.com/FALAK097/pinloom",
+    imageUrl: "/projects/pinloom.png",
+  },
+  {
     id: "glyph",
     title: "Glyph",
     description:

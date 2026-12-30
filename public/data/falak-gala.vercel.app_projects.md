@@ -77,6 +77,60 @@ Launch branded waitlist pages or embeds, grow signups with verified referral loo
 
 ![Waitlyze](https://falakgala.dev/_next/image?url=%2Fprojects%2Fwaitlyze.png&w=3840&q=75)
 
+## Cogni
+
+AI support desk for local businesses combining a website-trained AI assistant (Spark), shared team inbox, knowledge base, lead CRM, and booking workflows.
+
+### Tech Stack
+
+![TypeScript](https://falakgala.dev/skills/typescript.svg)
+
+![React.js](https://falakgala.dev/skills/react.svg)
+
+![Tailwind](https://falakgala.dev/skills/tailwindcss.svg)
+
+![Cloudflare](https://falakgala.dev/skills/cloudflare.svg)
+
+![Drizzle](https://falakgala.dev/skills/drizzle.svg)
+
+![BetterAuth](https://falakgala.dev/skills/better-auth.svg)
+
+![OpenAI](https://falakgala.dev/skills/openai.svg)
+
+![Resend](https://falakgala.dev/skills/resend.svg)
+
+- TanStack Start
+
+[GitHub](https://github.com/FALAK097/cogni)
+
+[Live Demo](https://cogni.morrowoodstudio.dev)
+
+![Cogni](https://falakgala.dev/_next/image?url=%2Fprojects%2Fcogni.png&w=3840&q=75)
+
+## Pinloom
+
+Open-source visual website feedback tool for studios. Clients pin notes on live sites with no login and hand fix packets to Slack, email, or AI agents via MCP.
+
+### Tech Stack
+
+![TypeScript](https://falakgala.dev/skills/typescript.svg)
+
+![React.js](https://falakgala.dev/skills/react.svg)
+
+![Tailwind](https://falakgala.dev/skills/tailwindcss.svg)
+
+![Cloudflare](https://falakgala.dev/skills/cloudflare.svg)
+
+- TanStack Start
+- Vite
+- MCP
+
+[GitHub](https://github.com/FALAK097/pinloom)
+
+[Live Demo](https://pinloom.morrowoodstudio.dev)
+
+![Pinloom](https://falakgala.dev/_next/image?url=%2Fprojects%2Fpinloom.png&w=3840&q=75)
+
 ## Glyph
 
 Local-first markdown editor and reader for macOS and Windows. Read local notes, edit markdown quickly, and keep everything on disk.

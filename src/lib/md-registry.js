@@ -50,7 +50,7 @@ export async function renderMarkdownRoute(rawPath) {
 
     const content = `# Falak Gala — Software, AI & Next.js Product Engineer
 
-> Minimalist Next.js developer portfolio and engineering blog of Falak Gala, a Software & AI Engineer based in Mumbai, India. Building production AI systems (Graph RAG, AI voice agents), full-stack SaaS products (Waitlyze, OutCallerAI), desktop tools (Glyph), and high-craft web software.
+> Minimalist Next.js developer portfolio and engineering blog of Falak Gala, a Software & AI Engineer based in Mumbai, India. Building production AI systems (Graph RAG, AI voice agents), full-stack SaaS products (Waitlyze, Cogni, Pinloom, OutCallerAI), desktop tools (Glyph), and high-craft web software.
 
 ## Navigation
 - [Home](${SITE_URL}/)

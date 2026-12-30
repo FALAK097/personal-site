@@ -127,6 +127,24 @@ const websiteJsonLd = {
         "https://www.linkedin.com/in/falak-gala",
         "https://dev.to/falakgala",
         "https://waitlyze.com",
+        "https://cogni.morrowoodstudio.dev",
+        "https://pinloom.morrowoodstudio.dev",
+        "https://morrowoodstudio.dev",
+      ],
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://morrowoodstudio.dev/#organization",
+      name: "Morrowood Studio",
+      url: "https://morrowoodstudio.dev",
+      description:
+        "Independent studio building websites, digital products, and practical AI tools.",
+      founder: {
+        "@id": "https://falakgala.dev/#person",
+      },
+      sameAs: [
+        "https://cogni.morrowoodstudio.dev",
+        "https://pinloom.morrowoodstudio.dev",
       ],
     },
     {

@@ -22,7 +22,7 @@ export function ProjectList({ projects, compact = false }) {
           <article key={project.id} className={cn("group", view === "list" && "flat-row")}>
             {view === "grid" ? (
               <div className="portfolio-hover space-y-3">
-                <a href={project.deployedUrl || project.githubUrl} target="_blank" rel="noreferrer" className="relative block aspect-[16/10] overflow-hidden rounded-lg bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay-500">
+                <a href={project.deployedUrl || project.githubUrl} target="_blank" rel="noopener" className="relative block aspect-[16/10] overflow-hidden rounded-lg bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay-500">
                   <Image src={project.imageUrl} alt={`${project.title} product preview`} fill priority={index < 2} sizes="(max-width: 640px) 100vw, 320px" className="object-cover object-top transition-transform duration-200 [@media(hover:hover)_and_(pointer:fine)]:group-hover:scale-[1.015] motion-reduce:transform-none motion-reduce:transition-none" />
                 </a>
                 <ProjectCopy project={project} />
@@ -40,7 +40,7 @@ function ProjectCopy({ project }) {
     <div className="space-y-2">
       <div className="flex items-start justify-between gap-4">
         <div>
-          <h2 className="text-base font-medium tracking-tight"><a href={project.deployedUrl || project.githubUrl} target="_blank" rel="noreferrer" className="after:absolute after:inset-0 after:rounded-md">{project.title}</a> {project.kind === "work" ? <span className="relative z-10 ml-1 inline-flex translate-y-[-1px] items-center gap-1.5 rounded-full bg-clay-500/10 px-2 py-[3px] align-middle text-[11px] font-medium leading-none text-clay-700 dark:text-clay-300"><span aria-hidden="true" className="size-1.5 rounded-full bg-clay-500" />Work</span> : null}</h2>
+          <h2 className="text-base font-medium tracking-tight"><a href={project.deployedUrl || project.githubUrl} target="_blank" rel="noopener" className="after:absolute after:inset-0 after:rounded-md">{project.title}</a> {project.kind === "work" ? <span className="relative z-10 ml-1 inline-flex translate-y-[-1px] items-center gap-1.5 rounded-full bg-clay-500/10 px-2 py-[3px] align-middle text-[11px] font-medium leading-none text-clay-700 dark:text-clay-300"><span aria-hidden="true" className="size-1.5 rounded-full bg-clay-500" />Work</span> : null}</h2>
           <p className="mt-1 max-w-[58ch] text-sm leading-6 text-muted-foreground">{project.description}</p>
         </div>
         <div className="flex shrink-0 items-center gap-1">
@@ -56,5 +56,5 @@ function ProjectCopy({ project }) {
 }
 
 function ProjectLink({ href, label, children }) {
-  return <a href={href} target="_blank" rel="noreferrer" aria-label={label} className="relative z-10 grid size-8 place-items-center rounded-md text-muted-foreground transition-colors duration-100 hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay-500 [&_svg]:size-3.5 [&_svg]:stroke-[1.75]">{children}</a>;
+  return <a href={href} target="_blank" rel="noopener" aria-label={label} className="relative z-10 grid size-8 place-items-center rounded-md text-muted-foreground transition-colors duration-100 hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay-500 [&_svg]:size-3.5 [&_svg]:stroke-[1.75]">{children}</a>;
 }

@@ -87,6 +87,15 @@ export function Footer() {
           <a href="/site-map" className="underline-offset-4 hover:underline">
             site map
           </a>
+          {" · "}
+          <a
+            href="https://morrowoodstudio.dev"
+            target="_blank"
+            rel="noopener"
+            className="underline-offset-4 hover:underline"
+          >
+            Morrowood Studio
+          </a>
         </p>
       </div>
       <FooterSeascape />

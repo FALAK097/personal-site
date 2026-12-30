@@ -9,8 +9,8 @@ const projectsDescription =
   "Projects by Falak Gala: production AI systems, developer tools, and SaaS products, including Waitlyze, a form builder and launch waitlist platform.";
 const waitlyzeShareImage = {
   url: "/projects/waitlyze.png",
-  width: 1734,
-  height: 907,
+  width: 1200,
+  height: 630,
   alt: "Waitlyze form builder and waitlist platform for forms, referrals, responses, and analytics.",
 };
 const projectsMetadata = createMetadata({

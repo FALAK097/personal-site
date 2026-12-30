@@ -8,7 +8,7 @@ export async function GET() {
     name: "Falak Gala",
     url: SITE_URL,
     description:
-      "Portfolio and engineering blog of Falak Gala — Software & AI Engineer building production AI systems, SaaS products (Waitlyze, OutCallerAI), and minimalist Next.js software.",
+      "Portfolio and engineering blog of Falak Gala — Software & AI Engineer building production AI systems, SaaS products (Waitlyze, Cogni, Pinloom, OutCallerAI), and minimalist Next.js software.",
     contact: {
       email: "hi@falakgala.dev",
       url: `${SITE_URL}/contact`,

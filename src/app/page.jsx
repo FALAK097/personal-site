@@ -14,7 +14,7 @@ export const metadata = createMetadata({
     absolute: "Falak Gala — Software, AI & Next.js Product Engineer",
   },
   description:
-    "Minimalist Next.js developer portfolio and engineering notes by Falak Gala. Shipping AI systems, Waitlyze, OutCallerAI, and high-craft web software.",
+    "Minimalist Next.js developer portfolio and engineering notes by Falak Gala. Shipping AI systems, Waitlyze, Cogni, Pinloom, and high-craft web software.",
   path: "/",
 });
 

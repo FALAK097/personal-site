@@ -95,7 +95,6 @@ export const projects = [
       "TypeScript",
       "Tailwind",
     ],
-    deployedUrl: "https://glyph.falakgala.dev",
     githubUrl: "https://github.com/FALAK097/glyph",
     imageUrl: "/projects/glyph.png",
   },
@@ -118,7 +117,7 @@ export const projects = [
       "Tesseract.js",
       "Cloudflare",
     ],
-    deployedUrl: "https://dms.falakgala.dev",
+    githubUrl: "https://github.com/FALAK097/dms",
     imageUrl: "/projects/dms.png",
   },
   {
@@ -190,7 +189,6 @@ export const projects = [
     description:
       "Convert code snippets into beautiful images with customizable themes and styles.",
     tags: ["TypeScript", "React.js", "Next.js", "Tailwind", "Cloudflare"],
-    deployedUrl: "https://codetoimg.falakgala.dev",
     githubUrl: "https://github.com/FALAK097/codetoimg",
     imageUrl: "/projects/codetoimg.png",
   },

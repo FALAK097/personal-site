@@ -91,41 +91,6 @@ jobs:
                   "expected_status": [200],
                   "must_contain": "cogni",
               },
-              {
-                  "project": "DMS",
-                  "repo": "FALAK097/dms",
-                  "url": "https://dms.falakgala.dev",
-                  "expected_status": [200],
-                  "must_contain": "DMS",
-              },
-              {
-                  "project": "Glyph Web",
-                  "repo": "FALAK097/glyph",
-                  "url": "https://glyph.falakgala.dev",
-                  "expected_status": [200],
-                  "must_contain": "Glyph",
-              },
-              {
-                  "project": "FitHub",
-                  "repo": "FALAK097/fithub_landing_page",
-                  "url": "https://fithub.falakgala.dev",
-                  "expected_status": [200],
-                  "must_contain": "FitHub",
-              },
-              {
-                  "project": "Luscious",
-                  "repo": "FALAK097/Luscious",
-                  "url": "https://luscious.falakgala.dev",
-                  "expected_status": [200],
-                  "must_contain": "<div id=\"root\"",
-              },
-              {
-                  "project": "CodeToImg",
-                  "repo": "FALAK097/codetoimg",
-                  "url": "https://codetoimg.falakgala.dev",
-                  "expected_status": [200],
-                  "must_contain": "<html",
-              },
           ]
 
           def check_endpoint(item):

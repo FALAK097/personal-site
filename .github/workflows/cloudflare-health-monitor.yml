@@ -87,9 +87,16 @@ jobs:
               {
                   "project": "Cogni",
                   "repo": "FALAK097/cogni",
-                  "url": "https://cogni.falakgala.dev",
+                  "url": "https://cogni.morrowoodstudio.dev",
                   "expected_status": [200],
                   "must_contain": "cogni",
+              },
+              {
+                  "project": "Pinloom",
+                  "repo": "FALAK097/pinloom",
+                  "url": "https://pinloom.morrowoodstudio.dev",
+                  "expected_status": [200],
+                  "must_contain": "pinloom",
               },
           ]
 
